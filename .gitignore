@@ -5,4 +5,4 @@
 *.log
 *.toc
 *.out
-main.txt
+main*.txt

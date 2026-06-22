@@ -101,6 +101,6 @@
 \contentsline {subsection}{\numberline {4.5}Выводы по результатам рабочего проекта}{104}{subsection.4.5}%
 \contentsline {section}{ЗАКЛЮЧЕНИЕ}{105}{section*.32}%
 \contentsline {section}{СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ}{105}{section*.32}%
-\contentsline {section}{ПРИЛОЖЕНИЕ А\ Представление графического материала}{109}{section*.34}%
-\contentsline {section}{ПРИЛОЖЕНИЕ Б\ Фрагменты исходного кода программы}{118}{section*.43}%
-\contentsline {section}{На отдельных листах (CD-RW в прикрепленном конверте)}{130}{lstnumber.-5.118}%
+\contentsline {section}{ПРИЛОЖЕНИЕ А\ Представление графического материала}{110}{section*.34}%
+\contentsline {section}{ПРИЛОЖЕНИЕ Б\ Фрагменты исходного кода программы}{119}{section*.43}%
+\contentsline {section}{На отдельных листах (CD-RW в прикрепленном конверте)}{131}{lstnumber.-5.118}%
