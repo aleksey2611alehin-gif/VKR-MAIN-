@@ -1,0 +1,19 @@
+% Общая преамбула плакатов Приложения А.
+% Сборка: xelatex (нужен для подключения системного шрифта GOSTtypeA через fontspec).
+\documentclass[border=0pt]{standalone}
+
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta,positioning,shapes.geometric}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainfont{Times New Roman}[Script=Cyrillic]
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+
+% Шрифт основной надписи, рамки и угловых граф — строго GOST type A.
+\newfontfamily\gost{GOST_A.TTF}[Path=fonts/, Script=Cyrillic]
+% Тело плаката — Times New Roman (как в исходных плакатах).
+\newfontfamily\bodyfont{Times New Roman}[Script=Cyrillic, Ligatures=TeX]
+\newfontfamily\bodyfontbf{Times New Roman Bold}[Script=Cyrillic, Ligatures=TeX]

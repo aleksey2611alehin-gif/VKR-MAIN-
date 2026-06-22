@@ -1,0 +1,20 @@
+% Плакат А.5 — «Диаграмма последовательности записи тренировки»
+\input{preamble}
+
+\def\PTitle{Диаграмма последовательности\\записи тренировки}
+\def\PSheet{5}
+\def\PNum{5}
+
+\input{frame}
+
+\begin{document}
+\begin{plakat}
+  \def\cx{428}
+
+  \node[font=\bodyfontbf\fontsize{44}{52}\selectfont] at (\cx,555)
+    {Диаграмма последовательности записи тренировки};
+
+  \node[anchor=north] at (\cx,525)
+    {\includegraphics[height=455mm,width=760mm,keepaspectratio]{../images/fittrack_workout_sequence.eps}};
+\end{plakat}
+\end{document}

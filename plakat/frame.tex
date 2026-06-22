@@ -1,0 +1,91 @@
+% Общая рамка + штамп (ГОСТ 2.104 Форма 1) для всех плакатов Приложения А.
+% Одинаково на всех листах; меняются только \PTitle, \PSheet, \PNum.
+%
+% Система координат внутри plakat: миллиметры, начало в левом-нижнем углу листа.
+% Лист A1 ландшафт: 841 x 594 мм.
+
+\def\PDesignation{ВКРБ 2206196.09.03.04.26.001}
+
+% --- размеры листа и рамки ---
+\def\SheetW{841}
+\def\SheetH{594}
+\def\MarginL{20}
+\def\MarginO{5}
+
+% Координаты внутренней рамки
+\edef\FrameL{\MarginL}
+\edef\FrameB{\MarginO}
+\pgfmathsetmacro\FrameR{\SheetW-\MarginO}
+\pgfmathsetmacro\FrameT{\SheetH-\MarginO}
+
+% --- штамп: 185 x 55, правый-нижний угол внутренней рамки ---
+\def\StW{185}
+\def\StH{55}
+\pgfmathsetmacro\StRx{\FrameR}
+\pgfmathsetmacro\StLx{\FrameR-\StW}
+\pgfmathsetmacro\StBy{\FrameB}
+\pgfmathsetmacro\StTy{\FrameB+\StH}
+
+\newenvironment{plakat}{%
+  \begin{tikzpicture}[x=1mm,y=1mm,line cap=rect,line join=miter]
+  \useasboundingbox (0,0) rectangle (\SheetW,\SheetH);
+  \draw[line width=1pt] (\FrameL,\FrameB) rectangle (\FrameR,\FrameT);
+
+  % ======== ОСНОВНАЯ НАДПИСЬ (штамп) ========
+  \begin{scope}[shift={(\StLx,\StBy)}]
+    \gost
+    \def\tw{0.5pt}
+    \def\thw{1pt}
+    \draw[line width=\thw] (0,0) rectangle (185,55);
+
+    \draw[line width=\thw] (0,40) -- (185,40);
+    \foreach \y in {5,10,15,20,25,30,35} \draw[line width=\tw] (0,\y) -- (65,\y);
+    \draw[line width=\tw] (135,50) -- (185,50);
+    \draw[line width=\tw] (65,20) -- (185,20);
+
+    \foreach \x in {27,50,58} \draw[line width=\tw] (\x,0) -- (\x,40);
+    \draw[line width=\thw] (65,0) -- (65,55);
+    \draw[line width=\thw] (135,0) -- (135,55);
+    \foreach \x in {150,167} \draw[line width=\tw] (\x,40) -- (\x,55);
+    \draw[line width=\tw] (160,20) -- (160,40);
+
+    % ======== ТЕКСТ ШТАМПА ========
+    \node[font=\gost\scriptsize] at (38.5,37.5) {Фамилия И. О.};
+    \node[font=\gost\scriptsize] at (54,37.5) {Подп.};
+    \node[font=\gost\scriptsize] at (61.5,37.5) {Дата};
+    \node[font=\gost\scriptsize,anchor=west] at (1,32.5) {Автор работы};
+    \node[font=\gost\scriptsize,anchor=west] at (1,27.5) {Руководитель};
+    \node[font=\gost\scriptsize,anchor=west] at (1,22.5) {Нормоконтроль};
+    \node[font=\gost\scriptsize] at (38.5,32.5) {Алехин А. А.};
+    \node[font=\gost\scriptsize] at (38.5,27.5) {Кочура Е. П.};
+    \node[font=\gost\scriptsize] at (38.5,22.5) {Чаплыгин А. А.};
+
+    \node[font=\gost\large] at (100,47.5) {\PDesignation};
+    \node[font=\gost\large,align=center] at (100,30) {\PTitle};
+    \node[font=\gost\footnotesize,align=center] at (100,10)
+      {Выпускная квалификационная\\работа бакалавра};
+
+    \node[font=\gost\scriptsize] at (142.5,52.5) {Лит.};
+    \node[font=\gost\scriptsize] at (158.5,52.5) {Масса};
+    \node[font=\gost\scriptsize] at (176,52.5) {Масштаб};
+
+    \node[font=\gost\scriptsize] at (147.5,30) {Лист \PSheet};
+    \node[font=\gost\scriptsize] at (172.5,30) {Листов 8};
+
+    \node[font=\gost] at (160,10) {ЮЗГУ ПО-22б};
+  \end{scope}
+
+  % ======== ДОПОЛНИТЕЛЬНАЯ ГРАФА ========
+  \begin{scope}
+    \draw[line width=0.5pt] (\FrameL,\FrameT-14) rectangle (\FrameL+70,\FrameT);
+    \node[font=\gost\large,rotate=180] at (\FrameL+35,\FrameT-7) {\PDesignation};
+  \end{scope}
+
+  % ======== УГЛОВОЙ НОМЕР ПЛАКАТА ========
+  \begin{scope}
+    \draw[line width=0.5pt] (\FrameR-26,\FrameT-26) rectangle (\FrameR,\FrameT);
+    \node[font=\gost\fontsize{48}{48}\selectfont] at (\FrameR-13,\FrameT-13) {\PNum};
+  \end{scope}
+}{%
+  \end{tikzpicture}%
+}

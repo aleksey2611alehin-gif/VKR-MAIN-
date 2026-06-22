@@ -1,0 +1,37 @@
+% Плакат А.1 — «Сведения о ВКРБ»
+\input{preamble}
+
+\def\PTitle{Сведения о ВКРБ}
+\def\PSheet{1}
+\def\PNum{1}
+
+\input{frame}
+
+\begin{document}
+\begin{plakat}
+  \def\cx{428}
+
+  \node[font=\bodyfontbf\fontsize{60}{72}\selectfont] at (\cx,520) {Сведения о ВКРБ};
+
+  \node[font=\bodyfontbf\fontsize{34}{40}\selectfont] at (\cx,458) {Минобрнауки России};
+  \node[font=\bodyfontbf\fontsize{34}{40}\selectfont] at (\cx,426) {Юго-Западный государственный университет};
+  \node[font=\bodyfont\fontsize{30}{36}\selectfont] at (\cx,382) {Кафедра программной инженерии};
+
+  \node[font=\bodyfontbf\fontsize{32}{40}\selectfont,align=center] at (\cx,324)
+    {ВЫПУСКНАЯ КВАЛИФИКАЦИОННАЯ РАБОТА\\ПО ПРОГРАММЕ БАКАЛАВРИАТА};
+
+  \node[font=\bodyfont\fontsize{27}{34}\selectfont,align=center] at (\cx,260)
+    {«Разработка программно-информационной системы\\
+    для мониторинга физической активности с применением\\
+    игровых механик для повышения вовлеченности пользователей»};
+
+  \node[font=\bodyfont\fontsize{25}{32}\selectfont,align=center] at (\cx,185)
+    {Направление подготовки: 09.03.04 Программная инженерия\\
+    Профиль: «Разработка программно-информационных систем»};
+
+  \node[font=\bodyfont\fontsize{28}{34}\selectfont,align=center] at (250,115)
+    {Руководитель ВКРБ\\к.т.н., доцент\\Кочура Евгений Петрович};
+  \node[font=\bodyfont\fontsize{28}{34}\selectfont,align=center] at (610,115)
+    {Автор ВКРБ\\студент группы ПО-22б\\Алехин Алексей Андреевич};
+\end{plakat}
+\end{document}

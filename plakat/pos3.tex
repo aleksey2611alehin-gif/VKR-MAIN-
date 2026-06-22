@@ -1,0 +1,20 @@
+% Плакат А.3 — «Диаграмма прецедентов программной системы»
+\input{preamble}
+
+\def\PTitle{Диаграмма прецедентов\\программной системы}
+\def\PSheet{3}
+\def\PNum{3}
+
+\input{frame}
+
+\begin{document}
+\begin{plakat}
+  \def\cx{428}
+
+  \node[font=\bodyfontbf\fontsize{44}{52}\selectfont] at (\cx,555)
+    {Диаграмма прецедентов программной системы};
+
+  \node[anchor=north] at (\cx,525)
+    {\includegraphics[height=455mm,width=760mm,keepaspectratio]{../images/fittrack_use_cases.png}};
+\end{plakat}
+\end{document}

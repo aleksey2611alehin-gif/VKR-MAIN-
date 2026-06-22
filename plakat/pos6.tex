@@ -1,0 +1,20 @@
+% Плакат А.6 — «Главная страница сайта»
+\input{preamble}
+
+\def\PTitle{Главная страница\\сайта}
+\def\PSheet{6}
+\def\PNum{6}
+
+\input{frame}
+
+\begin{document}
+\begin{plakat}
+  \def\cx{428}
+
+  \node[font=\bodyfontbf\fontsize{46}{55}\selectfont] at (\cx,555)
+    {Главная страница сайта FitTrack};
+
+  \node[anchor=north] at (\cx,520)
+    {\includegraphics[height=430mm,width=760mm,keepaspectratio]{../images/fittrack_auth.png}};
+\end{plakat}
+\end{document}

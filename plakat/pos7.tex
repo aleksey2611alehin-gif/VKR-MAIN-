@@ -1,0 +1,20 @@
+% Плакат А.7 — «Интерактивная карта мышц»
+\input{preamble}
+
+\def\PTitle{Интерактивная\\карта мышц}
+\def\PSheet{7}
+\def\PNum{7}
+
+\input{frame}
+
+\begin{document}
+\begin{plakat}
+  \def\cx{428}
+
+  \node[font=\bodyfontbf\fontsize{46}{55}\selectfont] at (\cx,555)
+    {Интерактивная карта мышц};
+
+  \node[anchor=north] at (\cx,520)
+    {\includegraphics[height=430mm,width=760mm,keepaspectratio]{../images/fittrack_plan_muscles.png}};
+\end{plakat}
+\end{document}

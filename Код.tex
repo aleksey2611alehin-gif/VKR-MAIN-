@@ -1,0 +1,84 @@
+\appendix{Фрагменты исходного кода программы}
+
+\newcommand{\codefragmenttitle}[1]{\par\filbreak\noindent\textbf{#1}\par\nopagebreak[4]}
+
+В приложении приведены фрагменты исходного кода программно-информационной системы FitTrack, отражающие основные механизмы серверной и клиентской частей: завершение тренировки, расчет опыта, проверку достижений и работу интерактивной карты мышц.
+
+\codefragmenttitle{Фрагмент маршрута завершения тренировки}
+
+Фрагмент серверного маршрута показывает последовательность обработки завершенной тренировки: сбор выполненных подходов, расчет общего объема, дистанции, калорий, тренировочного опыта, обновление серии активности и проверку достижений пользователя.
+
+\lstinputlisting[
+    language=Python,
+    firstline=432,
+    lastline=515,
+    frame=single
+]{../backend/app/api/v1/endpoints/workouts.py}
+
+\codefragmenttitle{Фрагмент расчета опыта за тренировку}
+
+В данном фрагменте приведена логика начисления опыта за выполненные подходы. Для разных типов упражнений используются различные признаки: время выполнения, количество повторений, рабочий вес и дистанция.
+
+\lstinputlisting[
+    language=Python,
+    firstline=35,
+    lastline=88,
+    frame=single
+]{../backend/app/gamification/xp_engine.py}
+
+\codefragmenttitle{Фрагмент проверки достижений пользователя}
+
+Фрагмент демонстрирует проверку условий игровых достижений. Система анализирует количество тренировок, подходов, суммарный тренировочный объем, количество задействованных групп мышц, серию активности и общий опыт пользователя.
+
+\lstinputlisting[
+    language=Python,
+    firstline=142,
+    lastline=219,
+    frame=single
+]{../backend/app/gamification/achievement_engine.py}
+
+\codefragmenttitle{Фрагмент интерактивной карты мышц}
+
+Фрагмент клиентского компонента показывает выбор группы мышц и переключение режима отображения нагрузки. Компонент получает статистику по мышечным группам, выделяет активную область на SVG-схеме и передает выбранную группу в родительский компонент.
+
+\lstinputlisting[
+    language=C,
+    firstline=45,
+    lastline=120,
+    frame=single
+]{../frontend/src/components/MuscleMap.tsx}
+
+\codefragmenttitle{Фрагмент недельного планирования тренировок}
+
+Фрагмент страницы недельного плана показывает загрузку справочников, статистики и текущего расписания, а также добавление или удаление упражнения из выбранного дня недели.
+
+\lstinputlisting[
+    language=C,
+    firstline=94,
+    lastline=211,
+    frame=single
+]{../frontend/src/pages/WeeklyPlanPage.tsx}
+
+\ifВКР{
+\newpage
+\addcontentsline{toc}{section}{На отдельных листах (CD-RW в прикрепленном конверте)}
+\noindent
+\begin{tabular}{p{5.8cm}C{4.8cm}C{4.8cm}}
+   Автор ВКР & \lhrulefill{\fill} & \fillcenter\Автор \\
+            \setarstrut{\footnotesize}
+           & \footnotesize{(подпись, дата)} & \\
+            \restorearstrut
+   Руководитель ВКР & \lhrulefill{\fill} & \fillcenter\Руководитель \\
+            \setarstrut{\footnotesize}
+           & \footnotesize{(подпись, дата)} & \\
+            \restorearstrut
+   Нормоконтроль & \lhrulefill{\fill} & \fillcenter\Нормоконтроль \\
+            \setarstrut{\footnotesize}
+           & \footnotesize{(подпись, дата)} & \\
+            \restorearstrut
+\end{tabular}
+\vskip 2cm
+\begin{center}
+\textbf{Место для диска}
+\end{center}
+}\fi

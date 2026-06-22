@@ -1,0 +1,8 @@
+*~
+*.aux
+*.pdf
+*.dvi
+*.log
+*.toc
+*.out
+main.txt

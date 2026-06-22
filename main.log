@@ -1,0 +1,2173 @@
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.6.6)  22 JUN 2026 09:44
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**main.tex
+(./main.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-05-26>
+(./setup.tex (./vkr.cls
+Document Class: vkr VKR class
+(d:/latex/2026/texmf-dist/tex/latex/fontspec/fontspec.sty
+(d:/latex/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+(d:/latex/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2026-05-26 L3 programming layer (loader) 
+
+(d:/latex/2026/texmf-dist/tex/latex/l3backend/l3backend-xetex.def
+File: l3backend-xetex.def 2026-02-18 L3 backend support: XeTeX
+\g__graphics_track_int=\count273
+\g__pdfannot_backend_int=\count274
+\g__pdfannot_backend_link_int=\count275
+))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+
+(d:/latex/2026/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count276
+\l__fontspec_language_int=\count277
+\l__fontspec_strnum_int=\count278
+\l__fontspec_tmp_int=\count279
+\l__fontspec_tmpa_int=\count280
+\l__fontspec_tmpb_int=\count281
+\l__fontspec_tmpc_int=\count282
+\l__fontspec_em_int=\count283
+\l__fontspec_emdef_int=\count284
+\l__fontspec_strong_int=\count285
+\l__fontspec_strongdef_int=\count286
+\l__fontspec_tmpa_dim=\dimen150
+\l__fontspec_tmpb_dim=\dimen151
+\l__fontspec_tmpc_dim=\dimen152
+
+(d:/latex/2026/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+)
+(d:/latex/2026/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+
+Package fontspec Info: 
+(fontspec)             Font family 'TimesNewRoman(0)' created for font 'Times
+(fontspec)             New Roman' with options [Ligatures=TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Times New
+(fontspec)             Roman/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: <->"Times New
+(fontspec)             Roman/OT:script=latn;language=dflt;+smcp;mapping=tex-tex
+t;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"Times New
+(fontspec)             Roman/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: <->"Times
+(fontspec)             New
+(fontspec)             Roman/B/OT:script=latn;language=dflt;+smcp;mapping=tex-t
+ext;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->"Times New
+(fontspec)             Roman/I/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"Times New
+(fontspec)             Roman/I/OT:script=latn;language=dflt;+smcp;mapping=tex-t
+ext;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"Times New
+(fontspec)             Roman/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"Times New
+(fontspec)             Roman/BI/OT:script=latn;language=dflt;+smcp;mapping=tex-
+text;"
+
+\pagetop=\skip49
+\pagebottom=\skip50
+\pageleft=\skip51
+\pageright=\skip52
+\pwidth=\skip53
+\pheight=\skip54
+\saved@arstrutbox=\box53
+\c@section=\count287
+\c@subsection=\count288
+\c@subsubsection=\count289
+\c@paragraph=\count290
+\c@figure=\count291
+\c@figurecnt=\count292
+\abovecaptionskip=\skip55
+\belowcaptionskip=\skip56
+\c@table=\count293
+\c@tablecnt=\count294
+\c@lastpage=\count295
+\c@числоПлакатов=\count296
+\c@bibcount=\count297
+)
+(d:/latex/2026/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2026/05/20 v26.8 The multilingual framework for LuaLaTeX, pdfLaT
+eX and XeLaTeX
+\babel@savecnt=\count298
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2084.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2086.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2088.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2089.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2090.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2092.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2117.
+\U@D=\dimen153
+\l@unhyphenated=\language91
+
+(d:/latex/2026/texmf-dist/tex/generic/babel/xebabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count299
+
+(d:/latex/2026/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(d:/latex/2026/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+Package babel Info: Importing font and identification data for english
+(babel)             from babel-en.ini. Reported on input line 4356.
+
+(d:/latex/2026/texmf-dist/tex/generic/babel-english/english.ldf
+Language: english 2017/06/06 v3.3r English support from the babel system
+Package babel Info: Hyphen rules for 'canadian' set to \l@english
+(babel)             (\language0). Reported on input line 102.
+Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
+(babel)             (\language22). Reported on input line 105.
+Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
+(babel)             (\language22). Reported on input line 108.
+)
+Package babel Info: Importing font and identification data for russian
+(babel)             from babel-ru.ini. Reported on input line 4356.
+
+(d:/latex/2026/texmf-dist/tex/generic/babel-russian/russianb.ldf
+File: russianb.ldf 2021/01/10 1.3m Russian support for the Babel system
+Language: russian 2020/09/09 1.3k Russian support for the Babel system
+Package babel Info: Making " an active character on input line 124.
+Package babel Info: Default for \cyrdash is provided on input line 163.
+)
+(d:/latex/2026/texmf-dist/tex/generic/babel/cyrl2uni.def
+File: cyrl2uni.def 2026/05/03 v0.3 Map to Unicode from Cyrillic LICR
+))
+(d:/latex/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(d:/latex/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(d:/latex/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+
+(d:/latex/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(d:/latex/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+
+(d:/latex/2026/texmf-dist/tex/latex/graphics-def/xetex.def
+File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen154
+\Gin@req@width=\dimen155
+)
+(d:/latex/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2026-04-24 v7.01q Hypertext links for LaTeX
+
+(d:/latex/2026/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+(d:/latex/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(d:/latex/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(d:/latex/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(d:/latex/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(d:/latex/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(d:/latex/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+))
+(d:/latex/2026/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(d:/latex/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+
+(d:/latex/2026/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(d:/latex/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(d:/latex/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count300
+)
+(d:/latex/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count301
+)
+(d:/latex/2026/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen156
+\Hy@linkcounter=\count302
+\Hy@pagecounter=\count303
+
+(d:/latex/2026/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2026-04-24 v7.01q Hyperref: PDFDocEncoding definition (HO)
+)
+(d:/latex/2026/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count304
+
+(d:/latex/2026/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2026-04-24 v7.01q Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Option `unicode' set `true' on input line 3164.
+Package hyperref Info: Hyper figures OFF on input line 4199.
+Package hyperref Info: Link nesting OFF on input line 4204.
+Package hyperref Info: Hyper index ON on input line 4207.
+Package hyperref Info: Plain pages OFF on input line 4214.
+Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4466.
+\c@Hy@tempcnt=\count305
+
+(d:/latex/2026/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4805.
+\XeTeXLinkMargin=\dimen157
+
+(d:/latex/2026/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(d:/latex/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count306
+\Field@Width=\dimen158
+\Fld@charsize=\dimen159
+Package hyperref Info: Hyper figures OFF on input line 6091.
+Package hyperref Info: Link nesting OFF on input line 6096.
+Package hyperref Info: Hyper index ON on input line 6099.
+Package hyperref Info: backreferencing OFF on input line 6106.
+Package hyperref Info: Link coloring OFF on input line 6111.
+Package hyperref Info: Link coloring with OCG OFF on input line 6116.
+Package hyperref Info: PDF/A mode OFF on input line 6121.
+\Hy@abspage=\count307
+\c@Item=\count308
+\c@Hfootnote=\count309
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+
+(d:/latex/2026/texmf-dist/tex/latex/hyperref/hxetex.def
+File: hxetex.def 2026-04-24 v7.01q Hyperref driver for XeTeX
+\pdfm@box=\box54
+\c@Hy@AnnotLevel=\count310
+\HyField@AnnotCount=\count311
+\Fld@listcount=\count312
+\c@bookmark@seq@number=\count313
+
+(d:/latex/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(d:/latex/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip57
+)
+(d:/latex/2026/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count314
+\float@exts=\toks18
+\float@box=\box55
+\@float@everytoks=\toks19
+\@floatcapt=\box56
+)
+(d:/latex/2026/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+Package: pdflscape 2025-06-23 v0.14 Display of landscape pages in PDF
+
+(d:/latex/2026/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+Package: pdflscape-nometadata 2025-06-23 v0.14 Display of landscape pages in PD
+F (HO)
+
+(d:/latex/2026/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: dvipdfm (xetex) on input line 98.
+
+)) (./xltabular.sty
+Package: xltabular 2020/11/04 v0.2e `xltabular' package (hv,RN)
+
+(d:/latex/2026/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+
+(d:/latex/2026/texmf-dist/tex/latex/tools/array.sty
+Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen160
+\ar@mcellbox=\box57
+\extrarowheight=\dimen161
+\NC@list=\toks20
+\extratabsurround=\skip58
+\backup@length=\skip59
+\ar@cellbox=\box58
+)
+\TX@col@width=\dimen162
+\TX@old@table=\dimen163
+\TX@old@col=\dimen164
+\TX@target=\dimen165
+\TX@delta=\dimen166
+\TX@cols=\count315
+\TX@ftn=\toks21
+)
+(d:/latex/2026/texmf-dist/tex/latex/ltablex/ltablex.sty
+Package: ltablex 2014/08/13 v1.1 Modified tabularx
+
+(d:/latex/2026/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2026-01-28 v4.27 Multi-page Table package (DPC)
+\LTleft=\skip60
+\LTright=\skip61
+\LTpre=\skip62
+\LTpost=\skip63
+\LTchunksize=\count316
+\LTcapwidth=\dimen167
+\LT@head=\box59
+\LT@firsthead=\box60
+\LT@foot=\box61
+\LT@lastfoot=\box62
+\LT@gbox=\box63
+\LT@cols=\count317
+\LT@rows=\count318
+\c@LT@tables=\count319
+\c@LT@chunks=\count320
+\LT@p@ftn=\toks22
+)))
+(d:/latex/2026/texmf-dist/tex/latex/makecell/makecell.sty
+Package: makecell 2009/08/03 V0.1e Managing of Tab Column Heads and Cells
+\rotheadsize=\dimen168
+\c@nlinenum=\count321
+\TeXr@lab=\toks23
+)
+(d:/latex/2026/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+
+Package array Warning: Redefining primitive column r on input line 17.
+
+(d:/latex/2026/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(d:/latex/2026/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen169
+\captionmargin=\dimen170
+\caption@leftmargin=\dimen171
+\caption@rightmargin=\dimen172
+\caption@width=\dimen173
+\caption@indent=\dimen174
+\caption@parindent=\dimen175
+\caption@hangindent=\dimen176
+Package caption Info: Unknown document class (or package),
+(caption)             standard defaults will be used.
+Package caption Info: \@makecaption = \long macro:#1#2->\vskip \abovecaptionski
+p \sbox \@tempboxa {#1 -- #2}\ifdim \wd \@tempboxa >\hsize #1 -- #2\par \else \
+global \@minipagefalse \if \instring {Таб}{#1} \hb@xt@ \hsize {\box \@tempboxa 
+\hfil }\else \hb@xt@ \hsize {\hfil \box \@tempboxa \hfil }\fi \fi \vskip \below
+captionskip  on input line 1175.
+)
+
+Package caption Warning: Unknown document class (or package),
+(caption)                standard defaults will be used.
+See the caption package documentation for explanation.
+
+\c@caption@flags=\count322
+\c@continuedfloat=\count323
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: longtable package is loaded.
+(d:/latex/2026/texmf-dist/tex/latex/caption/ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+))
+(d:/latex/2026/texmf-dist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip64
+\enit@outerparindent=\dimen177
+\enit@toks=\toks24
+\enit@inbox=\box64
+\enit@count@id=\count324
+\enitdp@description=\count325
+)
+(d:/latex/2026/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2026-05-17 v1.3f Standard LaTeX Color (DPC)
+
+(d:/latex/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: xetex.def on input line 149.
+
+(d:/latex/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(d:/latex/2026/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count326
+\lst@gtempboxa=\box65
+\lst@token=\toks25
+\lst@length=\count327
+\lst@currlwidth=\dimen178
+\lst@column=\count328
+\lst@pos=\count329
+\lst@lostspace=\dimen179
+\lst@width=\dimen180
+\lst@newlines=\count330
+\lst@lineno=\count331
+\lst@maxwidth=\dimen181
+
+(d:/latex/2026/texmf-dist/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+(d:/latex/2026/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count332
+\lst@skipnumbers=\count333
+\lst@framebox=\box66
+)
+(d:/latex/2026/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+Package fontspec Info: 
+(fontspec)             Verdana scale = 0.7.
+
+
+Package fontspec Info: 
+(fontspec)             Verdana scale = 0.7.
+
+
+Package fontspec Info: 
+(fontspec)             Verdana scale = 0.7.
+
+
+Package fontspec Info: 
+(fontspec)             Verdana/B scale = 0.7.
+
+
+Package fontspec Info: 
+(fontspec)             Verdana/B scale = 0.7.
+
+
+Package fontspec Info: 
+(fontspec)             Verdana/I scale = 0.7.
+
+
+Package fontspec Info: 
+(fontspec)             Verdana/I scale = 0.7.
+
+
+Package fontspec Info: 
+(fontspec)             Verdana/BI scale = 0.7.
+
+
+Package fontspec Info: 
+(fontspec)             Verdana/BI scale = 0.7.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Verdana(0)' created for font 'Verdana'
+(fontspec)             with options
+(fontspec)             [WordSpace={1,0,0},HyphenChar=None,PunctuationSpace=Word
+Space,Scale=0.7].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[0.7]"Verdana/OT:script=latn;language=dflt;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->s*[0.7]"Verdana/OT:script=latn;language=dflt;+smcp;"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[0.7]"Verdana/B/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->s*[0.7]"Verdana/B/OT:script=latn;language=dflt;+smcp;
+"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->s*[0.7]"Verdana/I/OT:script=latn;language=dflt;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->s*[0.7]"Verdana/I/OT:script=latn;language=dflt;+smcp;
+"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.7]"Verdana/BI/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->s*[0.7]"Verdana/BI/OT:script=latn;language=dflt;+smcp
+;"
+(fontspec)             and font adjustment code:
+(fontspec)             \fontdimen 2\font =1\fontdimen 2\font \fontdimen 3\font
+(fontspec)             =0\fontdimen 3\font \fontdimen 4\font =0\fontdimen
+(fontspec)             4\font \fontdimen 7\font =0\fontdimen 2\font
+(fontspec)             \tex_hyphenchar:D \font =-1\scan_stop: 
+
+
+(d:/latex/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(d:/latex/2026/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+)) (./main.aux
+Package babel Info: 'russian' activates 'russian' shorthands.
+(babel)             Reported on input line 8.
+)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 33.
+LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 33.
+LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 33.
+LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 33.
+LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 33.
+LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 33.
+LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 33.
+LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 33.
+LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 33.
+LaTeX Font Info:    ... okay on input line 33.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 33.
+LaTeX Font Info:    ... okay on input line 33.
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup4
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 33.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 33.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 33.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 33.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 33.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 33.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 33.
+LaTeX Font Info:    Redeclaring math accent \check on input line 33.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 33.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 33.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \colon on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 33.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 33.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 33.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 33.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 3
+3.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 33.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/m/n on input line 
+33.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/m/n on 
+input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/TimesNewRoman(0)/m/it on input line
+ 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/b/n on input line 
+33.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/Verdana(0)/m/n on input line 33.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/b/n on 
+input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/TimesNewRoman(0)/b/it on input lin
+e 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/Verdana(0)/b/n on input line 33.
+LaTeX Info: Redefining \th on input line 33.
+Package hyperref Info: Link coloring OFF on input line 33.
+
+(./main.out) (./main.out)
+\@outlinefile=\write3
+\openout3 = `main.out'.
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: listings package is loaded.
+Package caption Info: End \AtBeginDocument code.
+\c@lstlisting=\count334
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14.4> on input line 35.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 35.
+
+Overfull \hbox (4.70218pt too wide) in paragraph at lines 35--35
+[] 
+ []
+
+
+Overfull \hbox (4.70218pt too wide) in paragraph at lines 35--35
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 35--35
+
+ []
+
+[1] (./ЛистЗадания.tex
+Underfull \hbox (badness 7613) in paragraph at lines 57--58
+[]\TU/TimesNewRoman(0)/m/n/14.4 реализовать клиентскую и серверную части web-пр
+иложения
+ []
+
+[2] (./main.lop)
+\tf@lop=\write4
+\openout4 = `main.lop'.
+
+
+Overfull \hbox (4.70218pt too wide) in paragraph at lines 92--103
+[][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 92--103
+
+ []
+
+) (./Реферат.tex [3]
+\c=\count335
+\last=\count336
+\pnul=\count337
+\c=\count338
+\last=\count339
+\pnul=\count340
+\c=\count341
+\last=\count342
+\pnul=\count343
+\c=\count344
+\last=\count345
+\pnul=\count346
+
+Underfull \hbox (badness 2293) in paragraph at lines 9--10
+[]\TU/TimesNewRoman(0)/m/n/14.4 Целью выпускной квалификационной работы являетс
+я разработка
+ []
+
+
+Underfull \hbox (badness 1708) in paragraph at lines 13--14
+\TU/TimesNewRoman(0)/m/n/14.4 недельное планирование, интерактивная карта мышц,
+ статистика, опыт,
+ []
+
+
+Underfull \hbox (badness 3375) in paragraph at lines 15--16
+\TU/TimesNewRoman(0)/m/n/14.4 кейсов, охватывающих основные пользовательские сц
+енарии. Результа-
+ []
+
+[4]
+\c=\count347
+\last=\count348
+\pnul=\count349
+\c=\count350
+\last=\count351
+\pnul=\count352
+\c=\count353
+\last=\count354
+\pnul=\count355
+\c=\count356
+\last=\count357
+\pnul=\count358
+
+Underfull \hbox (badness 2073) in paragraph at lines 26--27
+[]\TU/TimesNewRoman(0)/m/n/14.4 The purpose of the final qualifying work is to 
+develop a software-
+ []
+
+) [5] (./main.toc [6] [7] [8])
+\tf@toc=\write5
+\openout5 = `main.toc'.
+
+ (./main.lpc)
+\tf@lpc=\write6
+\openout6 = `main.lpc'.
+
+ (./Обозначения.tex
+Underfull \hbox (badness 10000) in paragraph at lines 1--1
+
+ []
+
+[9] [10]) (./Введение.tex [11] [12]
+Underfull \hbox (badness 10000) in paragraph at lines 19--20
+[]\TU/TimesNewRoman(0)/m/n/14.4 реализовать клиентскую и серверную части web-пр
+иложения
+ []
+
+\c=\count359
+\last=\count360
+\pnul=\count361
+[13]) (./Анализ.tex [14] [15]
+Underfull \hbox (badness 1320) in paragraph at lines 41--42
+[]\TU/TimesNewRoman(0)/m/n/14.4 Можно выделить следующие основные недостатки су
+ществующих
+ []
+
+[16] [17]
+Underfull \hbox (badness 6141) in paragraph at lines 79--80
+[]\TU/TimesNewRoman(0)/m/n/14.4 Sportal позиционируется как бесплатный дневник 
+тренировок и
+ []
+
+[18]
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Дневник тренировок,
+ []
+
+
+Underfull \hbox (badness 2213) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 аналитика прогресса, лич-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 ные рекорды, программы
+ []
+
+
+Underfull \hbox (badness 5504) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 тренировок с интеллекту-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Расширенные типы под-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 ходов и рекомендатель-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 ные функции усложняют
+ []
+
+
+Underfull \hbox (badness 4792) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 начальную версию персо-
+ []
+
+
+Underfull \hbox (badness 2653) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 нировок и питания, цели,
+ []
+
+
+Underfull \hbox (badness 1264) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 аналитика, календарь, гра-
+ []
+
+
+Underfull \hbox (badness 2856) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 фики, база упражнений и
+ []
+
+
+Underfull \hbox (badness 2875) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 программ, публикация ре-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Питание, статьи, публи-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 кации и большая база
+ []
+
+
+Underfull \hbox (badness 6032) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 вые программы, создание
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 собственных программ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 корректировка планов,
+ []
+
+
+Underfull \hbox (badness 1817) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 общение с участниками и
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Акцент на готовых про-
+ []
+
+
+Underfull \hbox (badness 7814) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 граммах и коммуникации
+ []
+
+
+Underfull \hbox (badness 6094) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 делает сервис шире, чем
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 персональный дневник
+ []
+
+
+Underfull \hbox (badness 2443) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 со статистикой и игровой
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+[]|\TU/TimesNewRoman(0)/m/n/14.4 План тренировок, кален-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 дарь, питание, замеры,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 личные рекорды, серии,
+ []
+
+
+Underfull \hbox (badness 1325) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 бейджи, карта активности,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 ский кабинет усложняют
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 систему; для текущей
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 разработки достаточно
+ []
+
+
+Underfull \hbox (badness 1881) in paragraph at lines 116--116
+\TU/TimesNewRoman(0)/m/n/14.4 личного учета, статистики
+ []
+
+[19]) (./ТехЗадание.tex [20]
+Underfull \hbox (badness 1490) in paragraph at lines 5--6
+\TU/TimesNewRoman(0)/m/n/14.4 фикационную работу бакалавра по проектированию и 
+реализации web-
+ []
+
+[21]
+Underfull \hbox (badness 10000) in paragraph at lines 25--26
+[]\TU/TimesNewRoman(0)/m/n/14.4 реализовать клиентскую и серверную части web-пр
+иложения
+ []
+
+
+Underfull \hbox (badness 2197) in paragraph at lines 41--42
+[]\TU/TimesNewRoman(0)/m/n/14.4 данные упражнений в составе тренировки: связь т
+ренировки с
+ []
+
+[22]
+File: images/fittrack_use_cases.png Graphic file (type bmp)
+<images/fittrack_use_cases.png>
+ [23] [24]
+Underfull \hbox (badness 1286) in paragraph at lines 102--103
+[]\TU/TimesNewRoman(0)/m/n/14.4 Для неавторизованного пользователя должны быть 
+предусмотрены
+ []
+
+File: images/fittrack_auth.png Graphic file (type bmp)
+<images/fittrack_auth.png>
+[25]
+File: images/fittrack_dashboard.png Graphic file (type bmp)
+<images/fittrack_dashboard.png>
+ [26]
+File: images/fittrack_workouts.png Graphic file (type bmp)
+<images/fittrack_workouts.png>
+ [27]
+File: images/fittrack_plan_muscles.png Graphic file (type bmp)
+<images/fittrack_plan_muscles.png>
+File: images/fittrack_achievements.png Graphic file (type bmp)
+<images/fittrack_achievements.png>
+ [28]
+File: images/fittrack_streak.png Graphic file (type bmp)
+<images/fittrack_streak.png>
+File: images/fittrack_profile.png Graphic file (type bmp)
+<images/fittrack_profile.png>
+ [29] [30]
+Underfull \hbox (badness 10000) in paragraph at lines 197--198
+[]\TU/TimesNewRoman(0)/m/n/14.4 Программная система должна работать как браузер
+ное web-
+ []
+
+
+Underfull \hbox (badness 2050) in paragraph at lines 197--198
+\TU/TimesNewRoman(0)/m/n/14.4 приложение в современных браузерах с поддержкой J
+avaScript и быть
+ []
+
+[31]
+Underfull \hbox (badness 3942) in paragraph at lines 212--213
+[]\TU/TimesNewRoman(0)/m/n/14.4 В данном разделе приведены основные варианты ис
+пользования
+ []
+
+[32] [33]
+Underfull \hbox (badness 10000) in paragraph at lines 307--307
+[]\TU/TimesNewRoman(0)/b/n/14.4 2.5.5 Вариант использования «Добавление упражне
+ния в
+ []
+
+[34]
+Underfull \hbox (badness 5985) in paragraph at lines 370--370
+[]\TU/TimesNewRoman(0)/b/n/14.4 2.5.8 Вариант использования «Планирование трени
+ровок на
+ []
+
+[35]
+Underfull \hbox (badness 8170) in paragraph at lines 421--421
+[]\TU/TimesNewRoman(0)/b/n/14.4 2.5.11 Вариант использования «Просмотр и редакт
+ирование
+ []
+
+[36]
+Underfull \hbox (badness 10000) in paragraph at lines 446--446
+[]\TU/TimesNewRoman(0)/b/n/14.4 2.5.12 Вариант использования «Просмотр социальн
+ой
+ []
+
+[37]) (./ТехПроект.tex [38]
+Underfull \hbox (badness 1024) in paragraph at lines 7--8
+\TU/TimesNewRoman(0)/m/n/14.4 проверяет принадлежность данных и вызывает компон
+енты тренировок,
+ []
+
+File: images/fittrack_architecture.png Graphic file (type bmp)
+<images/fittrack_architecture.png>
+[39]
+Underfull \hbox (badness 10000) in paragraph at lines 48--48
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Типизация данных, параметров
+ []
+
+
+Underfull \hbox (badness 1715) in paragraph at lines 48--48
+\TU/TimesNewRoman(0)/m/n/14.4 полнение операций с базой дан-
+ []
+
+[40]
+Underfull \hbox (badness 6284) in paragraph at lines 74--74
+\TU/TimesNewRoman(0)/m/n/14.4 цы приложения и связывает
+ []
+
+
+Underfull \hbox (badness 3838) in paragraph at lines 74--74
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Проверяет наличие авторизо-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 74--74
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Компоненты ин-
+ []
+
+
+Underfull \hbox (badness 4660) in paragraph at lines 74--74
+\TU/TimesNewRoman(0)/m/n/14.4 ных страницах для карточек
+ []
+
+[41]
+Underfull \hbox (badness 10000) in paragraph at lines 94--94
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Панель показате-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 94--94
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Отображение общего опыта,
+ []
+
+
+Underfull \hbox (badness 1354) in paragraph at lines 94--94
+\TU/TimesNewRoman(0)/m/n/14.4 уровня, серии тренировок, гра-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 94--94
+\TU/TimesNewRoman(0)/m/n/14.4 фика активности и таблицы
+ []
+
+
+Underfull \hbox (badness 1168) in paragraph at lines 94--94
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Просмотр списка тренировок и
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 94--94
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Карточка трени-
+ []
+
+
+Underfull \hbox (badness 7944) in paragraph at lines 94--94
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Распределение упражнений по
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 94--94
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Сравнение пользователей по
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 94--94
+\TU/TimesNewRoman(0)/m/n/14.4 уровню и количеству очков
+ []
+
+
+Underfull \hbox (badness 1292) in paragraph at lines 94--94
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Просмотр данных профиля, за-
+ []
+
+[42] [43]
+Underfull \hbox (badness 6893) in paragraph at lines 150--150
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Проверка работоспособности серверного
+ []
+
+
+Underfull \hbox (badness 1264) in paragraph at lines 150--150
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Создание учетной записи пользователя и
+ []
+
+
+Underfull \hbox (badness 2189) in paragraph at lines 150--150
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Получение списка упражнений с учетом
+ []
+
+
+Underfull \hbox (badness 5970) in paragraph at lines 150--150
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Получение списка тренировок текущего
+ []
+
+
+Underfull \hbox (badness 2894) in paragraph at lines 150--150
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Получение календаря тренировочной ак-
+ []
+
+
+Underfull \hbox (badness 2744) in paragraph at lines 150--150
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Загрузка аватара пользователя и возврат
+ []
+
+[44] [45] [46] [47]
+Underfull \hbox (badness 2096) in paragraph at lines 193--193
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Создает объект FastAPI, под-
+ []
+
+
+Underfull \hbox (badness 1005) in paragraph at lines 193--193
+\TU/TimesNewRoman(0)/m/n/14.4 работчики ошибок и статиче-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 193--193
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Принимают HTTP-запросы,
+ []
+
+
+Underfull \hbox (badness 4001) in paragraph at lines 193--193
+\TU/TimesNewRoman(0)/m/n/14.4 ных с объектами серверного
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 193--193
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Выполняет расчет трениро-
+ []
+
+
+Underfull \hbox (badness 8132) in paragraph at lines 193--193
+\TU/TimesNewRoman(0)/m/n/14.4 вочных показателей, исполь-
+ []
+
+
+Underfull \hbox (badness 7415) in paragraph at lines 193--193
+\TU/TimesNewRoman(0)/m/n/14.4 зуемых в статистике и при
+ []
+
+
+Underfull \hbox (badness 2269) in paragraph at lines 193--193
+\TU/TimesNewRoman(0)/m/n/14.4 серии активности и проверя-
+ []
+
+
+Underfull \hbox (badness 3815) in paragraph at lines 193--193
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Содержат прикладные опера-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 193--193
+\TU/TimesNewRoman(0)/m/n/14.4 ции, которые используются
+ []
+
+[48] [49]
+Underfull \hbox (badness 1189) in paragraph at lines 233--233
+\TU/TimesNewRoman(0)/m/n/14.4 фильтрацией по группе мышц и
+ []
+
+[50]
+Underfull \hbox (badness 10000) in paragraph at lines 255--255
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Получение карточки выбранной
+ []
+
+
+Underfull \hbox (badness 4205) in paragraph at lines 255--255
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Добавление подхода к упражне-
+ []
+
+
+Underfull \hbox (badness 2197) in paragraph at lines 259--260
+[]\TU/TimesNewRoman(0)/m/n/14.4 Последовательность взаимодействия клиентской ча
+сти, серверного
+ []
+
+File: images/fittrack_workout_sequence.eps Graphic file (type eps)
+<images/fittrack_workout_sequence.eps>
+[51] [52] [53]
+Underfull \hbox (badness 10000) in paragraph at lines 294--295
+[]\TU/TimesNewRoman(0)/m/n/14.4 Основными сущностями базы данных являются \TU/V
+erdana(0)/m/n/14.4 users\TU/TimesNewRoman(0)/m/n/14.4 , \TU/Verdana(0)/m/n/14.4
+ workouts\TU/TimesNewRoman(0)/m/n/14.4 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 294--295
+\TU/Verdana(0)/m/n/14.4 workout_exercises\TU/TimesNewRoman(0)/m/n/14.4 , \TU/Ve
+rdana(0)/m/n/14.4 exercise_sets\TU/TimesNewRoman(0)/m/n/14.4 , \TU/Verdana(0)/m
+/n/14.4 exercises\TU/TimesNewRoman(0)/m/n/14.4 , \TU/Verdana(0)/m/n/14.4 muscle
+_groups\TU/TimesNewRoman(0)/m/n/14.4 , \TU/Verdana(0)/m/n/14.4 weekly_plan_item
+s\TU/TimesNewRoman(0)/m/n/14.4 ,
+ []
+
+File: images/fittrack_er.png Graphic file (type bmp)
+<images/fittrack_er.png>
+[54
+
+]
+Underfull \hbox (badness 5203) in paragraph at lines 306--307
+[]\TU/TimesNewRoman(0)/m/n/14.4 Достижения и пользователи связаны через таблицу
+ полученных
+ []
+
+
+Underfull \hbox (badness 5878) in paragraph at lines 306--307
+\TU/TimesNewRoman(0)/m/n/14.4 достижений. Подписки реализованы отдельной таблиц
+ей, содержащей
+ []
+
+[55]
+File: images/fittrack_relational_model.png Graphic file (type bmp)
+<images/fittrack_relational_model.png>
+ [56] [57]
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 376--376
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+[58]
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 396--396
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 396--396
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+[59]
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 428--428
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 445--445
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+[60]
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 461--461
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 480--480
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+[61]
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 497--497
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 512--512
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+[62]
+Underfull \hbox (badness 2326) in paragraph at lines 514--515
+[]\TU/TimesNewRoman(0)/m/n/14.4 Таблица \TU/Verdana(0)/m/n/14.4 xp_logs \TU/Tim
+esNewRoman(0)/m/n/14.4 хранит историю начисления опыта пользователю.
+ []
+
+
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 528--528
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 545--545
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+[63]
+Overfull \hbox (2.38686pt too wide) in paragraph at lines 560--560
+[]|\TU/TimesNewRoman(0)/m/n/14.4 TIMESTAMP| 
+ []
+
+
+Underfull \hbox (badness 1394) in paragraph at lines 582--582
+[]|\TU/TimesNewRoman(0)/m/n/14.4 контейнер клиентского приложения, собранного в
+
+ []
+
+[64]
+Underfull \hbox (badness 2318) in paragraph at lines 584--585
+[]\TU/TimesNewRoman(0)/m/n/14.4 Сервис \TU/Verdana(0)/m/n/14.4 db \TU/TimesNewR
+oman(0)/m/n/14.4 использует образ \TU/Verdana(0)/m/n/14.4 postgres:16-alpine\TU
+/TimesNewRoman(0)/m/n/14.4 ; данные сохраняются
+ []
+
+
+Underfull \hbox (badness 1796) in paragraph at lines 584--585
+\TU/TimesNewRoman(0)/m/n/14.4 во внешнем томе \TU/Verdana(0)/m/n/14.4 postgres_
+data\TU/TimesNewRoman(0)/m/n/14.4 , готовность СУБД проверяется командой
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 588--589
+[]\TU/TimesNewRoman(0)/m/n/14.4 Серверное приложение получает параметры через п
+еременные
+ []
+
+
+Underfull \hbox (badness 1259) in paragraph at lines 588--589
+\TU/Verdana(0)/m/n/14.4 DATABASE_URL\TU/TimesNewRoman(0)/m/n/14.4 , \TU/Verdana
+(0)/m/n/14.4 SECRET_KEY\TU/TimesNewRoman(0)/m/n/14.4 , \TU/Verdana(0)/m/n/14.4 
+ALGORITHM \TU/TimesNewRoman(0)/m/n/14.4 и \TU/Verdana(0)/m/n/14.4 ACCESS_TOKEN_
+EXPIRE_MINUTES\TU/TimesNewRoman(0)/m/n/14.4 . При
+ []
+
+) (./РабочийПроект.tex [65]
+Underfull \hbox (badness 1755) in paragraph at lines 24--24
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Аутентификация и
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Регистрация пользователя,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+\TU/TimesNewRoman(0)/m/n/14.4 проверка пароля, выдача
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+\TU/TimesNewRoman(0)/m/n/14.4 JWT-токена и получение
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+\TU/TimesNewRoman(0)/m/n/14.4 текущего пользователя для
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Тренировки и
+ []
+
+
+Underfull \hbox (badness 1178) in paragraph at lines 24--24
+\TU/TimesNewRoman(0)/m/n/14.4 подходов, получение списка
+ []
+
+
+Underfull \hbox (badness 3407) in paragraph at lines 24--24
+\TU/TimesNewRoman(0)/m/n/14.4 тренировок и справочников
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Аналитика актив-
+ []
+
+
+Underfull \hbox (badness 5622) in paragraph at lines 24--24
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Формирование агрегирован-
+ []
+
+
+Underfull \hbox (badness 1297) in paragraph at lines 24--24
+\TU/TimesNewRoman(0)/m/n/14.4 тивности, проверка условий
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Медиафайлы и
+ []
+
+
+Underfull \hbox (badness 1072) in paragraph at lines 24--24
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Социальные функ-
+ []
+
+
+Underfull \hbox (badness 1681) in paragraph at lines 24--24
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Подписка на пользователей,
+ []
+
+
+Underfull \hbox (badness 1694) in paragraph at lines 24--24
+\TU/TimesNewRoman(0)/m/n/14.4 отписка, получение публич-
+ []
+
+
+Underfull \hbox (badness 1867) in paragraph at lines 24--24
+\TU/TimesNewRoman(0)/m/n/14.4 писчиков и ленты трениро-
+ []
+
+[66] [67]
+Underfull \hbox (badness 1681) in paragraph at lines 53--53
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Проверяет учетные данные и
+ []
+
+
+Underfull \hbox (badness 2261) in paragraph at lines 53--53
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Возвращает сведения о теку-
+ []
+
+
+Underfull \hbox (badness 4168) in paragraph at lines 53--53
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Обновляет имя пользователя,
+ []
+
+
+Underfull \hbox (badness 4242) in paragraph at lines 53--53
+\TU/TimesNewRoman(0)/m/n/14.4 и цель тренировок текущего
+ []
+
+
+Underfull \hbox (badness 2726) in paragraph at lines 53--53
+\TU/TimesNewRoman(0)/m/n/14.4 дующего обращения к защи-
+ []
+
+[68]
+Underfull \hbox (badness 2846) in paragraph at lines 59--60
+[]\TU/TimesNewRoman(0)/m/n/14.4 Компоненты тренировок реализуют создание заняти
+я, добавление
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 63--64
+[]\TU/TimesNewRoman(0)/m/n/14.4 Добавление упражнения выполняется маршрутом \TU
+/Verdana(0)/m/n/14.4 POST
+ []
+
+
+Underfull \hbox (badness 6157) in paragraph at lines 63--64
+\TU/Verdana(0)/m/n/14.4 /workouts/{workout_id}/exercises\TU/TimesNewRoman(0)/m/
+n/14.4 . Перед созданием связи сервер проверяет
+ []
+
+
+Underfull \hbox (badness 4072) in paragraph at lines 63--64
+\TU/Verdana(0)/m/n/14.4 WorkoutExercise \TU/TimesNewRoman(0)/m/n/14.4 с идентиф
+икатором упражнения и порядковым номером
+ []
+
+[69]
+Underfull \hbox (badness 1406) in paragraph at lines 65--66
+[]\TU/TimesNewRoman(0)/m/n/14.4 Справочник упражнений отделен от пользовательск
+их тренировок.
+ []
+
+
+Underfull \hbox (badness 6332) in paragraph at lines 83--83
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Создание новой трени-
+ []
+
+
+Underfull \hbox (badness 2150) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/14.4 ровки текущего пользо-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/14.4 предварительной оцен-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+[]|\TU/TimesNewRoman(0)/m/n/14.4 идентификатор
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+[]|\TU/TimesNewRoman(0)/m/n/14.4 идентификатор
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Удаление тренировки,
+ []
+
+
+Underfull \hbox (badness 1460) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/14.4 принадлежащей текуще-
+ []
+
+
+Underfull \hbox (badness 5908) in paragraph at lines 83--83
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Добавление выбранного
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Получение справочника
+ []
+
+
+Underfull \hbox (badness 3471) in paragraph at lines 83--83
+\TU/TimesNewRoman(0)/m/n/14.4 упражнений с фильтра-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Получение справочника
+ []
+
+[70]
+Underfull \hbox (badness 1616) in paragraph at lines 96--97
+[]\TU/TimesNewRoman(0)/m/n/14.4 Маршрут \TU/Verdana(0)/m/n/14.4 POST /workouts/
+{workout_id}/complete \TU/TimesNewRoman(0)/m/n/14.4 собирает упражнения и
+ []
+
+
+Underfull \hbox (badness 1152) in paragraph at lines 113--113
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Количество подхо-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Записи \TU/Verdana(0)/m/n/14.4 ExerciseSet\TU/
+TimesNewRoman(0)/m/n/14.4 ,
+ []
+
+
+Underfull \hbox (badness 1082) in paragraph at lines 113--113
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Используется при начислении
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Общий трениро-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Произведение
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+\TU/Verdana(0)/m/n/14.4 weight \TU/TimesNewRoman(0)/m/n/14.4 и \TU/Verdana(0)/m
+/n/14.4 reps \TU/TimesNewRoman(0)/m/n/14.4 по
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Рассчитываются по дистан-
+ []
+
+
+Underfull \hbox (badness 1502) in paragraph at lines 113--113
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Фиксирует завершенное заня-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Открытые дости-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Условия выдачи
+ []
+
+[71] [72]
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Количество трениро-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+\TU/TimesNewRoman(0)/m/n/10.95 сессий по группам
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Пользователи, от-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+\TU/TimesNewRoman(0)/m/n/10.95 сортированные по
+ []
+
+
+Underfull \hbox (badness 2698) in paragraph at lines 146--146
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Формирование таблицы лидеров и соревнова-
+ []
+
+
+Underfull \hbox (badness 5260) in paragraph at lines 146--146
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Динамика максималь-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Количество трени-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+\TU/TimesNewRoman(0)/m/n/10.95 ровок и объем по
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Количество трени-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 146--146
+\TU/TimesNewRoman(0)/m/n/10.95 ровок и объем по
+ []
+
+
+Underfull \hbox (badness 6001) in paragraph at lines 146--146
+[]|\TU/TimesNewRoman(0)/m/n/10.95 Количество использо-
+ []
+
+[73] [74]
+Underfull \hbox (badness 10000) in paragraph at lines 157--158
+[]\TU/TimesNewRoman(0)/m/n/14.4 Сервис \TU/Verdana(0)/m/n/14.4 add_xp \TU/Times
+NewRoman(0)/m/n/14.4 увеличивает опыт, пересчитывает уровень через
+ []
+
+
+Underfull \hbox (badness 2529) in paragraph at lines 175--175
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Определение уровня пользо-
+ []
+
+
+Underfull \hbox (badness 7649) in paragraph at lines 175--175
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Проверка условий достиже-
+ []
+
+
+Underfull \hbox (badness 4543) in paragraph at lines 175--175
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Увеличение опыта, пересчет
+ []
+
+
+Underfull \hbox (badness 2012) in paragraph at lines 175--175
+\TU/TimesNewRoman(0)/m/n/14.4 уровня и создание записи в
+ []
+
+[75]
+Underfull \hbox (badness 5563) in paragraph at lines 196--196
+\TU/TimesNewRoman(0)/m/n/14.4 зданную и завершенную
+ []
+
+
+Underfull \hbox (badness 2662) in paragraph at lines 196--196
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Поддержка привычки за-
+ []
+
+
+Underfull \hbox (badness 2426) in paragraph at lines 196--196
+\TU/TimesNewRoman(0)/m/n/14.4 ровку, но и фактические
+ []
+
+
+Underfull \hbox (badness 4582) in paragraph at lines 196--196
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Мотивация поддерживать
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 196--196
+[]|\TU/Verdana(0)/m/n/14.4 total_volume >=
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 196--196
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Отражение накоплен-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 196--196
+\TU/TimesNewRoman(0)/m/n/14.4 ной силовой нагрузки
+ []
+
+
+Underfull \hbox (badness 5345) in paragraph at lines 196--196
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Разнообразие трениро-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 196--196
+[]|\TU/Verdana(0)/m/n/14.4 muscle_group_count
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 196--196
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Стимулирование бо-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 196--196
+\TU/TimesNewRoman(0)/m/n/14.4 лее сбалансированного
+ []
+
+
+Underfull \hbox (badness 7851) in paragraph at lines 196--196
+\TU/TimesNewRoman(0)/m/n/14.4 го прогресса в игровой
+ []
+
+[76]
+Underfull \hbox (badness 10000) in paragraph at lines 200--200
+[]\TU/TimesNewRoman(0)/b/n/14.4 4.1.6 Компоненты работы с медиафайлами и профил
+ем
+ []
+
+
+Underfull \hbox (badness 5147) in paragraph at lines 206--207
+[]\TU/TimesNewRoman(0)/m/n/14.4 Имя сохраненного файла формируется с использова
+нием UUID.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 206--207
+\TU/TimesNewRoman(0)/m/n/14.4 Для разных типов изображений используются каталог
+и \TU/Verdana(0)/m/n/14.4 media/avatars\TU/TimesNewRoman(0)/m/n/14.4 ,
+ []
+
+
+Underfull \hbox (badness 1389) in paragraph at lines 219--219
+[]|\TU/TimesNewRoman(0)/m/n/14.4 JWT-токен пользо-
+ []
+
+[77]
+Underfull \hbox (badness 4467) in paragraph at lines 244--244
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Получение списка подписчиков вы-
+ []
+
+
+Underfull \hbox (badness 1533) in paragraph at lines 244--244
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Получение списка пользователей, на
+ []
+
+[78] [79]
+Underfull \hbox (badness 3907) in paragraph at lines 277--277
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Панель мониторинга физиче-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 277--277
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Планирование недельного
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 277--277
+\TU/TimesNewRoman(0)/m/n/14.4 расписания тренировок и
+ []
+
+
+Underfull \hbox (badness 1400) in paragraph at lines 277--277
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Таблица лидеров по опыту и
+ []
+
+
+Underfull \hbox (badness 1077) in paragraph at lines 277--277
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Просмотр открытых и закры-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 277--277
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Просмотр профиля, загрузка
+ []
+
+[80]
+Underfull \hbox (badness 10000) in paragraph at lines 293--294
+[]\TU/TimesNewRoman(0)/m/n/14.4 Визуальная часть панели строится из компонентов
+ \TU/Verdana(0)/m/n/14.4 StatsCard\TU/TimesNewRoman(0)/m/n/14.4 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 309--309
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Количество трени-
+ []
+
+
+Underfull \hbox (badness 1442) in paragraph at lines 309--309
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Карточка общей активности
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 309--309
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Количество подхо-
+ []
+
+
+Underfull \hbox (badness 2237) in paragraph at lines 309--309
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Отображение игрового про-
+ []
+
+[81] [82]
+Underfull \hbox (badness 10000) in paragraph at lines 331--331
+[]\TU/TimesNewRoman(0)/b/n/14.4 4.2.6 Страницы достижений, серий активности и т
+аблицы
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 333--334
+[]\TU/TimesNewRoman(0)/m/n/14.4 Страница \TU/Verdana(0)/m/n/14.4 AchievementsPa
+ge \TU/TimesNewRoman(0)/m/n/14.4 получает достижения через
+ []
+
+
+Underfull \hbox (badness 1210) in paragraph at lines 333--334
+\TU/Verdana(0)/m/n/14.4 getUserAchievements\TU/TimesNewRoman(0)/m/n/14.4 . В от
+вете содержатся название, описание, иконка, на-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 337--338
+[]\TU/TimesNewRoman(0)/m/n/14.4 Страница \TU/Verdana(0)/m/n/14.4 LeaderboardPag
+e \TU/TimesNewRoman(0)/m/n/14.4 загружает таблицу лидеров через
+ []
+
+
+Underfull \hbox (badness 2828) in paragraph at lines 337--338
+\TU/Verdana(0)/m/n/14.4 getLeaderboard\TU/TimesNewRoman(0)/m/n/14.4 . Клиент от
+ображает имя, уровень и опыт без раскрытия
+ []
+
+[83]
+Underfull \hbox (badness 10000) in paragraph at lines 381--381
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Начальный уро-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 381--381
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Использование в
+ []
+
+[84] [85]
+Underfull \hbox (badness 2310) in paragraph at lines 425--425
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Первая трениров-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+\TU/TimesNewRoman(0)/m/n/14.4 ка или первый
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Достижение
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+\TU/TimesNewRoman(0)/m/n/14.4 заданного тре-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+\TU/TimesNewRoman(0)/m/n/14.4 нировочного
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Показывает накопленную
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Поддерживает привычку
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Несколько групп
+ []
+
+
+Underfull \hbox (badness 3895) in paragraph at lines 425--425
+\TU/TimesNewRoman(0)/m/n/14.4 мышц в истории
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+\TU/TimesNewRoman(0)/m/n/14.4 ня или порога
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Связывает тренировочную
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+\TU/TimesNewRoman(0)/m/n/14.4 активность с понятным
+ []
+
+[86] [87] [88]
+File: images/ТС-01(занятый email).png Graphic file (type bmp)
+<images/ТС-01(занятый email).png>
+ [89]
+Underfull \hbox (badness 1205) in paragraph at lines 503--504
+[]\TU/TimesNewRoman(0)/m/n/14.4 Ожидаемый результат: при корректных данных серв
+ер возвращает
+ []
+
+File: images/ТС-02(успешная авторизация).png Graphic file (type bmp)
+<images/ТС-02(успешная авторизация).png>
+File: images/ТС-02(обрабтка неправильного пароля).png Graphic file (type bmp)
+<images/ТС-02(обрабтка неправильного пароля).png>
+[90]
+File: images/ТС-03(Успешное добавление тренировки).png Graphic file (type bmp)
+<images/ТС-03(Успешное добавление тренировки).png>
+ [91]
+File: images/ТС-04(добавление упражнения).png Graphic file (type bmp)
+<images/ТС-04(добавление упражнения).png>
+ [92]
+File: images/ТС-05(добавление подхода).png Graphic file (type bmp)
+<images/ТС-05(добавление подхода).png>
+ [93] [94]
+File: images/ТС-06 Тренировка завершена.png Graphic file (type bmp)
+<images/ТС-06 Тренировка завершена.png>
+ [95]
+File: images/ТС-06 Тренировка завершена.png Graphic file (type bmp)
+<images/ТС-06 Тренировка завершена.png>
+ [96]
+File: images/тс-08 Достижение получено.png Graphic file (type bmp)
+<images/тс-08 Достижение получено.png>
+ [97]
+Underfull \hbox (badness 1337) in paragraph at lines 688--689
+[]\TU/TimesNewRoman(0)/m/n/14.4 Фактический результат: панель отобразила актуал
+ьные показатели,
+ []
+
+File: images/тс-09(до тренировки панель).png Graphic file (type bmp)
+<images/тс-09(до тренировки панель).png>
+File: images/тс-09 после тренировки.png Graphic file (type bmp)
+<images/тс-09 после тренировки.png>
+[98] [99]
+File: images/ТС-010 Нагрузка появилась(ягодицы).png Graphic file (type bmp)
+<images/ТС-010 Нагрузка появилась(ягодицы).png>
+ [100]
+File: images/ТС-011 успешное добавление аватара и новых данных.png Graphic file
+ (type bmp)
+<images/ТС-011 успешное добавление аватара и новых данных.png>
+ [101]
+File: images/ТС-012.png Graphic file (type bmp)
+<images/ТС-012.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Запуск серверного
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Запуск FastAPI-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 797--797
+\TU/TimesNewRoman(0)/m/n/14.4 приложения через
+ []
+
+
+Underfull \hbox (badness 1057) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 API принимает запросы и
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Запуск окружения
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Запуск сервисов \TU/Verdana(0)/m/n/14.4 db\TU/
+TimesNewRoman(0)/m/n/14.4 ,
+ []
+
+
+Underfull \hbox (badness 5893) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Компоненты системы до-
+ []
+
+
+Underfull \hbox (badness 1590) in paragraph at lines 797--797
+\TU/TimesNewRoman(0)/m/n/14.4 ступны в едином окруже-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Проверка недопу-
+ []
+
+
+Underfull \hbox (badness 2809) in paragraph at lines 797--797
+\TU/TimesNewRoman(0)/m/n/14.4 ширением вне допу-
+ []
+
+
+Underfull \hbox (badness 2875) in paragraph at lines 797--797
+\TU/TimesNewRoman(0)/m/n/14.4 и не сохраняет файл как
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Проверка отсут-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Открытие защищен-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 797--797
+\TU/TimesNewRoman(0)/m/n/14.4 ной страницы без
+ []
+
+
+Underfull \hbox (badness 3872) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Клиентская часть перена-
+ []
+
+
+Underfull \hbox (badness 5878) in paragraph at lines 797--797
+\TU/TimesNewRoman(0)/m/n/14.4 правляет пользователя на
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Проверка некор-
+ []
+
+
+Underfull \hbox (badness 5832) in paragraph at lines 797--797
+[]|\TU/TimesNewRoman(0)/m/n/14.4 Запрос защищенного
+ []
+
+
+Underfull \hbox (badness 2846) in paragraph at lines 797--797
+\TU/TimesNewRoman(0)/m/n/14.4 не возвращает персональ-
+ []
+
+[102] [103]) (./Заключение.tex [104]
+Underfull \hbox (badness 1009) in paragraph at lines 4--5
+[]\TU/TimesNewRoman(0)/m/n/14.4 В ходе выпускной квалификационной работы разраб
+отана система
+ []
+
+
+Underfull \hbox (badness 1275) in paragraph at lines 6--7
+\TU/TimesNewRoman(0)/m/n/14.4 бования, разработаны диаграммы вариантов использо
+вания, архитектура
+ []
+
+) (./СписокИсточников.tex [105]
+Underfull \hbox (badness 1960) in paragraph at lines 16--17
+[]\TU/TimesNewRoman(0)/m/n/14.4 OAuth2 with Password (and hashing), Bearer with
+ JWT tokens //
+ []
+
+
+Underfull \hbox (badness 1436) in paragraph at lines 17--18
+[]\TU/TimesNewRoman(0)/m/n/14.4 Pydantic Documentation : официальный сайт. – UR
+L: []$[][][][][] [] [] [] [][][][] []
+ []
+
+[106]
+Underfull \hbox (badness 1102) in paragraph at lines 26--27
+[]\TU/TimesNewRoman(0)/m/n/14.4 React Router Documentation : официальный сайт. 
+– URL: []$[][][][][] [] [] []
+ []
+
+[107]
+Underfull \hbox (badness 3029) in paragraph at lines 45--46
+[]\TU/TimesNewRoman(0)/m/n/14.4 OMG Unified Modeling Language (OMG UML). Versio
+n 2.5.1 :
+ []
+
+) (./Плакаты.tex [108] [109]
+File: plakat/pos1.eps Graphic file (type eps)
+<plakat/pos1.eps>
+File: plakat/pos2.eps Graphic file (type eps)
+<plakat/pos2.eps>
+ [110
+
+]
+File: plakat/pos3.eps Graphic file (type eps)
+<plakat/pos3.eps>
+ [111]
+File: plakat/pos4.eps Graphic file (type eps)
+<plakat/pos4.eps>
+ [112]
+File: plakat/pos5.eps Graphic file (type eps)
+<plakat/pos5.eps>
+ [113]
+File: plakat/pos6.png Graphic file (type bmp)
+<plakat/pos6.png>
+ [114]
+File: plakat/pos7.png Graphic file (type bmp)
+<plakat/pos7.png>
+ [115]
+File: plakat/pos8.eps Graphic file (type eps)
+<plakat/pos8.eps>
+ [116] [117])
+(./Код.tex
+Underfull \hbox (badness 1057) in paragraph at lines 5--6
+[]\TU/TimesNewRoman(0)/m/n/14.4 В приложении приведены фрагменты исходного кода
+ программно-
+ []
+
+(d:/latex/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
+nput line 16.
+
+(../backend/app/api/v1/endpoints/workouts.py [118
+
+] [119])
+(../backend/app/gamification/xp_engine.py [120] [121])
+(../backend/app/gamification/achievement_engine.py [122] [123])
+(../frontend/src/components/MuscleMap.tsx [124] [125])
+(../frontend/src/pages/WeeklyPlanPage.tsx [126] [127] [128]) [129]
+Overfull \hbox (4.70218pt too wide) in paragraph at lines 65--80
+[] 
+ []
+
+) [130] (./main.aux)
+ ***********
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-05-26>
+ ***********
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 3EE0ABA6C456CC690AA0B59ABB098013;35073.
+ ) 
+Here is how much of TeX's memory you used:
+ 17364 strings out of 467812
+ 335959 string characters out of 5428061
+ 1229950 words of memory out of 5000000
+ 46136 multiletter control sequences out of 15000+600000
+ 632013 words of font info for 88 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 93i,13n,110p,664b,2278s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on main.pdf (130 pages).

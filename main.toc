@@ -1,0 +1,106 @@
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{ВВЕДЕНИЕ}{12}{section*.5}%
+\contentsline {section}{\numberline {1}Анализ предметной области}{15}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Характеристика предметной области}{15}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Роли пользователей и процессы взаимодействия в системе учета тренировок}{15}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Проблематика существующих подходов к учету тренировок}{16}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Обоснование необходимости разработки web-приложения}{17}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Анализ существующих решений в области учета тренировок}{18}{subsection.1.5}%
+\contentsline {subsubsection}{\numberline {1.5.1}Sportal}{18}{subsubsection.1.5.1}%
+\contentsline {subsubsection}{\numberline {1.5.2}GymLog}{18}{subsubsection.1.5.2}%
+\contentsline {subsubsection}{\numberline {1.5.3}GymUp}{18}{subsubsection.1.5.3}%
+\contentsline {subsubsection}{\numberline {1.5.4}FitXP}{19}{subsubsection.1.5.4}%
+\contentsline {subsubsection}{\numberline {1.5.5}Сравнительная характеристика аналогов}{19}{subsubsection.1.5.5}%
+\contentsline {section}{\numberline {2}Техническое задание}{21}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Основание для разработки}{21}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Цель и назначение разработки}{21}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Задачи разработки}{21}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Требования к программной системе}{22}{subsection.2.4}%
+\contentsline {subsubsection}{\numberline {2.4.1}Требования к данным программной системы}{22}{subsubsection.2.4.1}%
+\contentsline {subsubsection}{\numberline {2.4.2}Функциональные требования к программной системе}{23}{subsubsection.2.4.2}%
+\contentsline {subsubsection}{\numberline {2.4.3}Требования к интерфейсу}{25}{subsubsection.2.4.3}%
+\contentsline {subsubsection}{\numberline {2.4.4}Требования к надежности}{30}{subsubsection.2.4.4}%
+\contentsline {subsubsection}{\numberline {2.4.5}Требования к информационной безопасности}{31}{subsubsection.2.4.5}%
+\contentsline {subsubsection}{\numberline {2.4.6}Требования к программной и технической совместимости}{31}{subsubsection.2.4.6}%
+\contentsline {subsection}{\numberline {2.5}Варианты использования программы}{32}{subsection.2.5}%
+\contentsline {subsubsection}{\numberline {2.5.1}Вариант использования «Регистрация пользователя»}{32}{subsubsection.2.5.1}%
+\contentsline {subsubsection}{\numberline {2.5.2}Вариант использования «Вход в систему»}{32}{subsubsection.2.5.2}%
+\contentsline {subsubsection}{\numberline {2.5.3}Вариант использования «Просмотр панели показателей»}{33}{subsubsection.2.5.3}%
+\contentsline {subsubsection}{\numberline {2.5.4}Вариант использования «Создание тренировки»}{33}{subsubsection.2.5.4}%
+\contentsline {subsubsection}{\numberline {2.5.5}Вариант использования «Добавление упражнения в тренировку»}{34}{subsubsection.2.5.5}%
+\contentsline {subsubsection}{\numberline {2.5.6}Вариант использования «Добавление подхода»}{34}{subsubsection.2.5.6}%
+\contentsline {subsubsection}{\numberline {2.5.7}Вариант использования «Завершение тренировки»}{35}{subsubsection.2.5.7}%
+\contentsline {subsubsection}{\numberline {2.5.8}Вариант использования «Планирование тренировок на неделю»}{35}{subsubsection.2.5.8}%
+\contentsline {subsubsection}{\numberline {2.5.9}Вариант использования «Просмотр достижений»}{36}{subsubsection.2.5.9}%
+\contentsline {subsubsection}{\numberline {2.5.10}Вариант использования «Просмотр серий активности»}{36}{subsubsection.2.5.10}%
+\contentsline {subsubsection}{\numberline {2.5.11}Вариант использования «Просмотр и редактирование профиля»}{36}{subsubsection.2.5.11}%
+\contentsline {subsubsection}{\numberline {2.5.12}Вариант использования «Просмотр социальной активности»}{37}{subsubsection.2.5.12}%
+\contentsline {subsubsection}{\numberline {2.5.13}Вариант использования «Выход из системы»}{38}{subsubsection.2.5.13}%
+\contentsline {subsection}{\numberline {2.6}Требования к оформлению документации}{38}{subsection.2.6}%
+\contentsline {section}{\numberline {3}Технический проект}{39}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Архитектура программной системы}{39}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Обоснование выбора технологий проектирования}{40}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Клиентская часть}{41}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Серверная часть}{44}{subsection.3.4}%
+\contentsline {subsubsection}{\numberline {3.4.1}Проектирование взаимодействия клиентской и серверной частей}{44}{subsubsection.3.4.1}%
+\contentsline {subsubsection}{\numberline {3.4.2}Служебный маршрут проверки работоспособности}{49}{subsubsection.3.4.2}%
+\contentsline {subsubsection}{\numberline {3.4.3}Аутентификация}{49}{subsubsection.3.4.3}%
+\contentsline {subsubsection}{\numberline {3.4.4}Упражнения и группы мышц}{50}{subsubsection.3.4.4}%
+\contentsline {subsubsection}{\numberline {3.4.5}Тренировки и подходы}{51}{subsubsection.3.4.5}%
+\contentsline {subsubsection}{\numberline {3.4.6}Статистика и аналитика}{53}{subsubsection.3.4.6}%
+\contentsline {subsubsection}{\numberline {3.4.7}Достижения и геймификация}{53}{subsubsection.3.4.7}%
+\contentsline {subsubsection}{\numberline {3.4.8}Медиафайлы и социальные функции}{53}{subsubsection.3.4.8}%
+\contentsline {subsection}{\numberline {3.5}Проект базы данных программно-информационной системы}{53}{subsection.3.5}%
+\contentsline {subsubsection}{\numberline {3.5.1}ER-модель данных}{54}{subsubsection.3.5.1}%
+\contentsline {subsubsection}{\numberline {3.5.2}Нормализация}{56}{subsubsection.3.5.2}%
+\contentsline {subsubsection}{\numberline {3.5.3}Реляционная модель данных}{56}{subsubsection.3.5.3}%
+\contentsline {subsubsection}{\numberline {3.5.4}Описание структуры таблиц}{58}{subsubsection.3.5.4}%
+\contentsline {subsection}{\numberline {3.6}Эксплуатация и развертывание}{64}{subsection.3.6}%
+\contentsline {section}{\numberline {4}Рабочий проект}{66}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Реализация серверной части программной системы}{66}{subsection.4.1}%
+\contentsline {subsubsection}{\numberline {4.1.1}Компоненты аутентификации и авторизации пользователей}{68}{subsubsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {4.1.2}Компоненты работы с тренировками и упражнениями}{69}{subsubsection.4.1.2}%
+\contentsline {subsubsection}{\numberline {4.1.3}Компоненты учета подходов и тренировочных показателей}{71}{subsubsection.4.1.3}%
+\contentsline {subsubsection}{\numberline {4.1.4}Компоненты аналитики физической активности}{73}{subsubsection.4.1.4}%
+\contentsline {subsubsection}{\numberline {4.1.5}Компоненты игровых механик}{75}{subsubsection.4.1.5}%
+\contentsline {subsubsection}{\numberline {4.1.6}Компоненты работы с медиафайлами и профилем пользователя}{77}{subsubsection.4.1.6}%
+\contentsline {subsubsection}{\numberline {4.1.7}Компоненты социальной активности пользователей}{78}{subsubsection.4.1.7}%
+\contentsline {subsection}{\numberline {4.2}Реализация клиентской части программной системы}{79}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {4.2.1}Маршрутизация и защита пользовательских страниц}{80}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.2}Страницы регистрации и входа в систему}{81}{subsubsection.4.2.2}%
+\contentsline {subsubsection}{\numberline {4.2.3}Панель мониторинга физической активности}{81}{subsubsection.4.2.3}%
+\contentsline {subsubsection}{\numberline {4.2.4}Страница тренировок и карточка тренировки}{82}{subsubsection.4.2.4}%
+\contentsline {subsubsection}{\numberline {4.2.5}Недельный план тренировок и карта мышечных групп}{83}{subsubsection.4.2.5}%
+\contentsline {subsubsection}{\numberline {4.2.6}Страницы достижений, серий активности и таблицы лидеров}{83}{subsubsection.4.2.6}%
+\contentsline {subsubsection}{\numberline {4.2.7}Страница профиля пользователя}{83}{subsubsection.4.2.7}%
+\contentsline {subsection}{\numberline {4.3}Реализация игровых механик для повышения вовлеченности}{84}{subsection.4.3}%
+\contentsline {subsubsection}{\numberline {4.3.1}Начисление опыта за тренировочную активность}{84}{subsubsection.4.3.1}%
+\contentsline {subsubsection}{\numberline {4.3.2}Расчет уровня пользователя}{84}{subsubsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.3}Обновление серии активности}{85}{subsubsection.4.3.3}%
+\contentsline {subsubsection}{\numberline {4.3.4}Проверка и выдача достижений}{86}{subsubsection.4.3.4}%
+\contentsline {subsection}{\numberline {4.4}Тестирование разработанной программной системы}{87}{subsection.4.4}%
+\contentsline {subsubsection}{\numberline {4.4.1}Сводная таблица тест-кейсов}{87}{subsubsection.4.4.1}%
+\contentsline {subsubsection}{\numberline {4.4.2}TC-01. Регистрация пользователя}{88}{subsubsection.4.4.2}%
+\contentsline {subsubsection}{\numberline {4.4.3}TC-02. Вход пользователя в систему}{89}{subsubsection.4.4.3}%
+\contentsline {subsubsection}{\numberline {4.4.4}TC-03. Создание тренировки}{91}{subsubsection.4.4.4}%
+\contentsline {subsubsection}{\numberline {4.4.5}TC-04. Добавление упражнения в тренировку}{92}{subsubsection.4.4.5}%
+\contentsline {subsubsection}{\numberline {4.4.6}TC-05. Добавление подхода к упражнению}{93}{subsubsection.4.4.6}%
+\contentsline {subsubsection}{\numberline {4.4.7}TC-06. Завершение тренировки}{94}{subsubsection.4.4.7}%
+\contentsline {subsubsection}{\numberline {4.4.8}TC-07. Начисление опыта и обновление уровня}{95}{subsubsection.4.4.8}%
+\contentsline {subsubsection}{\numberline {4.4.9}TC-08. Получение достижения}{96}{subsubsection.4.4.9}%
+\contentsline {subsubsection}{\numberline {4.4.10}TC-09. Просмотр панели показателей}{97}{subsubsection.4.4.10}%
+\contentsline {subsubsection}{\numberline {4.4.11}TC-10. Работа с недельным планом тренировок}{99}{subsubsection.4.4.11}%
+\contentsline {subsubsection}{\numberline {4.4.12}TC-11. Редактирование профиля и загрузка аватара}{100}{subsubsection.4.4.12}%
+\contentsline {subsubsection}{\numberline {4.4.13}TC-12. Проверка разграничения доступа к данным}{101}{subsubsection.4.4.13}%
+\contentsline {subsubsection}{\numberline {4.4.14}Нефункциональное тестирование}{103}{subsubsection.4.4.14}%
+\contentsline {subsubsection}{\numberline {4.4.15}Вывод по результатам тестирования}{103}{subsubsection.4.4.15}%
+\contentsline {subsection}{\numberline {4.5}Выводы по результатам рабочего проекта}{104}{subsection.4.5}%
+\contentsline {section}{ЗАКЛЮЧЕНИЕ}{105}{section*.32}%
+\contentsline {section}{СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ}{105}{section*.32}%
+\contentsline {section}{ПРИЛОЖЕНИЕ А\ Представление графического материала}{109}{section*.34}%
+\contentsline {section}{ПРИЛОЖЕНИЕ Б\ Фрагменты исходного кода программы}{118}{section*.43}%
+\contentsline {section}{На отдельных листах (CD-RW в прикрепленном конверте)}{130}{lstnumber.-5.118}%

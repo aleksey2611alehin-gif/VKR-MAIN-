@@ -1,0 +1,593 @@
+﻿\section{Технический проект}
+
+\subsection{Архитектура программной системы}
+
+FitTrack представляет собой клиент-серверное web-приложение. Пользователь работает через браузер; клиентская часть отвечает за маршрутизацию, интерфейс, хранение токена авторизации и запросы к серверу.
+
+Серверная часть реализует REST API, выполняет аутентификацию, проверяет принадлежность данных и вызывает компоненты тренировок, упражнений, статистики, достижений, социальных функций и медиафайлов. Структурированные данные хранятся в PostgreSQL, изображения -- в файловом хранилище.
+
+Схема архитектуры программной системы представлена на рисунке \ref{architecture:image}.
+
+\begin{figure}[H]
+\center{\includegraphics[width=0.82\linewidth]{fittrack_architecture}}
+\caption{Архитектура программной системы FitTrack}
+\label{architecture:image}
+\end{figure}
+
+Действия пользователя преобразуются в JSON-запросы к REST API. Для защищенных операций клиент передает JWT-токен, а сервер определяет пользователя и проверяет доступ.
+
+Сервер содержит прикладную логику тренировок, статистики и игровых показателей. Доступ к базе данных выполняется через SQLAlchemy.
+
+В базе данных сохраняются сведения о файле и путь к нему, а изображения выдаются сервером через статический маршрут.
+
+\subsection{Обоснование выбора технологий проектирования}
+
+Для реализации выбраны технологии для интерфейса, серверной логики и реляционного хранения данных.
+
+Клиентская часть использует React, TypeScript и Vite для компонентного интерфейса, типизации и сборки frontend-приложения.
+
+Серверная часть реализуется на Python с использованием FastAPI; работа с базой данных выполняется через SQLAlchemy.
+
+В качестве СУБД выбрана PostgreSQL, поддерживающая реляционные связи, ограничения целостности и язык SQL.
+
+Назначение основных технологий представлено в таблице \ref{techchoice:table}.
+
+\begin{xltabular}{\textwidth}{|p{3.4cm}|p{4.2cm}|X|}
+	\caption{Назначение технологий, используемых в программной системе\label{techchoice:table}}\\ \hline
+	\centrow Технология & \centrow Область применения & \centrow Назначение в проекте \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{techchoice:table}}
+	\centrow Технология & \centrow Область применения & \centrow Назначение в проекте \\ \hline
+	\finishhead
+	React & Клиентская часть & Построение страниц и переиспользуемых компонентов интерфейса. \\ \hline
+	TypeScript & Клиентская часть & Типизация данных, параметров функций и ответов серверного API. \\ \hline
+	Vite & Клиентская часть & Запуск проекта в режиме разработки и сборка frontend-приложения. \\ \hline
+	FastAPI & Серверная часть & Реализация REST API, маршрутов, зависимостей и обработки запросов. \\ \hline
+	SQLAlchemy & Серверная часть и БД & Описание моделей данных и выполнение операций с базой данных. \\ \hline
+	PostgreSQL & База данных & Хранение пользователей, тренировок, упражнений, подходов, достижений и статистических данных. \\ \hline
+\end{xltabular}
+
+\subsection{Клиентская часть}
+
+Клиентская часть реализована как одностраничное приложение и разделена на страницы, компоненты, маршруты, API-сервисы и модули авторизации.
+
+Общий макет включает боковую навигацию, заголовок раздела и рабочую область. Защищенные маршруты проверяют токен и при его отсутствии перенаправляют пользователя на страницу входа.
+
+Сетевое взаимодействие вынесено в общий API-клиент, где задается базовый адрес сервера и добавляется JWT-токен к исходящим запросам.
+
+Внутренние компоненты клиентской части представлены в таблице \ref{clientcomponents:table}.
+
+\begin{xltabular}{\textwidth}{|p{4.2cm}|p{4.2cm}|X|}
+	\caption{Внутренние компоненты клиентской части\label{clientcomponents:table}}\\ \hline
+	\centrow Компонент & \centrow Расположение & \centrow Назначение \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{clientcomponents:table}}
+	\centrow Компонент & \centrow Расположение & \centrow Назначение \\ \hline
+	\finishhead
+	Маршрутизация & \texttt{routes} & Описывает доступные страницы приложения и связывает URL с React-компонентами. \\ \hline
+	Защита маршрутов & \texttt{ProtectedRoute} & Проверяет наличие авторизованного сеанса перед открытием внутренних страниц. \\ \hline
+	Общий макет & \texttt{layouts} & Формирует базовую структуру экрана с навигацией и рабочей областью. \\ \hline
+	Страницы & \texttt{pages} & Реализуют основные пользовательские сценарии: панель, тренировки, план, достижения, серии и профиль. \\ \hline
+	Компоненты интерфейса & \texttt{components} & Используются повторно на разных страницах для карточек статистики, графиков, боковой панели, карты мышц и модальных окон. \\ \hline
+	Сервисы API & \texttt{services} & Выполняют запросы к серверной части и скрывают детали HTTP-взаимодействия от страниц. \\ \hline
+	Типы данных & \texttt{types} & Описывают структуры ответов API и объектов, используемых в клиентской части. \\ \hline
+\end{xltabular}
+
+Основные страницы клиентской части представлены в таблице \ref{clientpages:table}.
+
+\begin{xltabular}{\textwidth}{|p{4.2cm}|p{3.8cm}|X|}
+	\caption{Основные страницы клиентской части\label{clientpages:table}}\\ \hline
+	\centrow Страница & \centrow Маршрут & \centrow Назначение \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{clientpages:table}}
+	\centrow Страница & \centrow Маршрут & \centrow Назначение \\ \hline
+	\finishhead
+	Панель показателей & \texttt{/}, \texttt{/dashboard} & Отображение общего опыта, уровня, серии тренировок, графика активности и таблицы лидеров. \\ \hline
+	Тренировки & \texttt{/workouts} & Просмотр списка тренировок и создание новой тренировки. \\ \hline
+	Карточка тренировки & \makecell[l]{\texttt{/workouts/}\\\texttt{:workoutId}} & Просмотр тренировки, добавление упражнений и подходов, завершение тренировки. \\ \hline
+	План на неделю & \texttt{/plan} & Распределение упражнений по дням недели и работа с картой мышц. \\ \hline
+	Серии & \texttt{/streaks} & Просмотр серии активности и календаря тренировочных дней. \\ \hline
+	Достижения & \texttt{/achievements} & Просмотр доступных и полученных достижений пользователя. \\ \hline
+	Таблица лидеров & \texttt{/leaderboard} & Сравнение пользователей по уровню и количеству очков опыта. \\ \hline
+	Профиль & \texttt{/profile} & Просмотр данных профиля, загрузка аватара и выход из системы. \\ \hline
+	Вход и регистрация & \texttt{/login}, \texttt{/register} & Аутентификация пользователя и создание учетной записи. \\ \hline
+\end{xltabular}
+
+Карточка тренировки загружает занятие по идентификатору, отображает упражнения, фиксирует подходы и после завершения обновляет опыт и уровень по ответу API.
+
+Страницы статистики отображают агрегированные данные, рассчитанные на стороне API.
+
+\subsection{Серверная часть}
+
+Серверная часть реализует REST API и бизнес-логику приложения. В модуле запуска подключаются маршруты, middleware, обработчики ошибок, CORS и статическая раздача медиафайлов.
+
+Маршруты сгруппированы по функциональным областям: аутентификация, тренировки, упражнения, статистика, достижения, социальные функции и медиафайлы.
+
+\subsubsection{Проектирование взаимодействия клиентской и серверной частей}
+
+Взаимодействие клиента и сервера построено на HTTP-запросах. Клиент передает JSON или форму с файлом и получает JSON-ответ; страницы формируются на стороне React-приложения.
+
+Для защищенных операций клиент передает JWT-токен в заголовке \texttt{Authorization}. Основные HTTP-запросы представлены в таблице \ref{httprequests:table}.
+
+\begingroup
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{xltabular}{\textwidth}{|p{3.6cm}|p{1.7cm}|p{3.4cm}|X|}
+	\caption{Основные HTTP-запросы серверной части\label{httprequests:table}}\\ \hline
+	\centrow Маршрут & \centrow Метод & \centrow Входные данные & \centrow Результат \\ \hline
+	\centrow 1 & \centrow 2 & \centrow 3 & \centrow 4 \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{httprequests:table}}
+	\centrow 1 & \centrow 2 & \centrow 3 & \centrow 4 \\ \hline
+	\finishhead
+	\texttt{/} & GET & -- & Проверка работоспособности серверного API. \\ \hline
+	\texttt{/auth/register} & POST & \makecell[l]{email, username,\\password} & Создание учетной записи пользователя и возврат данных созданного пользователя. \\ \hline
+	\texttt{/auth/login} & POST & \makecell[l]{email,\\password} & Проверка учетных данных и выдача JWT-токена доступа. \\ \hline
+	\texttt{/auth/me} & GET & JWT-токен & Получение данных текущего авторизованного пользователя. \\ \hline
+	\texttt{/exercises/} & GET & \makecell[l]{muscle\_group\_id,\\search} & Получение списка упражнений с учетом фильтрации и поиска. \\ \hline
+	\makecell[l]{\texttt{/exercises/}\\\texttt{muscle-groups/all}} & GET & -- & Получение справочника групп мышц. \\ \hline
+	\makecell[l]{\texttt{/exercises/}\\\texttt{\{exercise\_id\}}} & GET & id в URL & Получение сведений о выбранном упражнении. \\ \hline
+	\texttt{/workouts/} & GET & \makecell[l]{JWT-токен,\\page, size} & Получение списка тренировок текущего пользователя. \\ \hline
+	\texttt{/workouts/} & POST & \makecell[l]{title, note,\\duration\_minutes,\\calories} & Создание новой тренировки. \\ \hline
+	\makecell[l]{\texttt{/workouts/}\\\texttt{\{workout\_id\}}} & GET & id в URL & Получение карточки выбранной тренировки. \\ \hline
+	\makecell[l]{\texttt{/workouts/}\\\texttt{\{workout\_id\}/}\\\texttt{exercises}} & POST & \makecell[l]{exercise\_id,\\order\_index} & Добавление упражнения в тренировку. \\ \hline
+	\makecell[l]{\texttt{/workouts/}\\\texttt{workout-}\\\texttt{exercises/}\\\texttt{\{id\}/sets}} & POST & \makecell[l]{set\_number, reps,\\weight,\\duration\_seconds,\\distance\_meters} & Добавление подхода к упражнению в составе тренировки. \\ \hline
+	\makecell[l]{\texttt{/workouts/}\\\texttt{\{workout\_id\}/}\\\texttt{complete}} & POST & id в URL & Завершение тренировки, расчет объема, начисление опыта и проверка достижений. \\ \hline
+	\makecell[l]{\texttt{/workouts/}\\\texttt{\{workout\_id\}}} & DELETE & id в URL & Удаление тренировки текущего пользователя. \\ \hline
+	\makecell[l]{\texttt{/dashboard/}\\\texttt{stats}} & GET & JWT-токен & Получение основных показателей панели: количества тренировок, объема, подходов, опыта, уровня и серии. \\ \hline
+	\makecell[l]{\texttt{/dashboard/}\\\texttt{heatmap}} & GET & JWT-токен & Получение данных карты активности по датам. \\ \hline
+	\makecell[l]{\texttt{/dashboard/}\\\texttt{muscle-stats}} & GET & JWT-токен & Получение статистики нагрузки по группам мышц. \\ \hline
+	\makecell[l]{\texttt{/dashboard/}\\\texttt{leaderboard}} & GET & page, size & Получение таблицы лидеров пользователей. \\ \hline
+	\makecell[l]{\texttt{/dashboard/}\\\texttt{activity-calendar}} & GET & JWT-токен & Получение календаря тренировочной активности. \\ \hline
+	\makecell[l]{\texttt{/dashboard/}\\\texttt{exercise-}\\\texttt{progress/}\\\texttt{\{exercise\_id\}}} & GET & id в URL & Получение динамики прогресса по выбранному упражнению. \\ \hline
+	\makecell[l]{\texttt{/achievements/}} & GET & JWT-токен & Получение списка достижений и признака их получения пользователем. \\ \hline
+	\makecell[l]{\texttt{/media/}\\\texttt{upload-avatar}} & POST & файл изображения & Загрузка аватара пользователя и возврат URL файла. \\ \hline
+	\makecell[l]{\texttt{/media/}\\\texttt{upload-workout-}\\\texttt{photo}} & POST & \makecell[l]{workout\_id,\\файл изображения} & Загрузка фотографии тренировки. \\ \hline
+	\makecell[l]{\texttt{/media/}\\\texttt{gallery}} & GET & JWT-токен & Получение списка медиафайлов пользователя. \\ \hline
+	\makecell[l]{\texttt{/social/}\\\texttt{follow/}\\\texttt{\{user\_id\}}} & POST & id в URL & Оформление подписки на пользователя. \\ \hline
+	\makecell[l]{\texttt{/social/}\\\texttt{unfollow/}\\\texttt{\{user\_id\}}} & DELETE & id в URL & Отмена подписки на пользователя. \\ \hline
+	\makecell[l]{\texttt{/social/}\\\texttt{feed}} & GET & \makecell[l]{JWT-токен,\\page, size} & Получение ленты тренировок пользователей, на которых оформлена подписка. \\ \hline
+\end{xltabular}
+\endgroup
+
+Примеры запросов и ответов API приведены в таблице \ref{apiexamples:table}.
+
+\begingroup
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{xltabular}{\textwidth}{|p{3.8cm}|p{5.1cm}|X|}
+	\caption{Примеры запросов и ответов API\label{apiexamples:table}}\\ \hline
+	\centrow Маршрут & \centrow Пример запроса & \centrow Пример ответа \\ \hline
+	\centrow 1 & \centrow 2 & \centrow 3 \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{apiexamples:table}}
+	\centrow 1 & \centrow 2 & \centrow 3 \\ \hline
+	\finishhead
+	\texttt{/auth/login} & \makecell[l]{\{email: "demo@fittrack.local",\\password: "demo12345"\}} & \makecell[l]{\{access\_token: "...",\\token\_type: "bearer"\}} \\ \hline
+	\texttt{/workouts/} & \makecell[l]{\{title: "Грудь и трицепс",\\duration\_minutes: 70,\\calories: 520\}} & \makecell[l]{\{id: "...",\\title: "Грудь и трицепс",\\created\_at: "..."\}} \\ \hline
+	\makecell[l]{\texttt{/workouts/}\\\texttt{\{workout\_id\}/}\\\texttt{exercises}} & \makecell[l]{\{exercise\_id: "...",\\order\_index: 1\}} & \makecell[l]{\{id: "...",\\workout\_id: "...",\\exercise\_id: "..."\}} \\ \hline
+	\makecell[l]{\texttt{/workouts/}\\\texttt{workout-}\\\texttt{exercises/}\\\texttt{\{id\}/sets}} & \makecell[l]{\{set\_number: 1,\\reps: 10, weight: 80\}} & \makecell[l]{\{id: "...",\\reps: 10, weight: 80\}} \\ \hline
+	\makecell[l]{\texttt{/workouts/}\\\texttt{\{workout\_id\}/}\\\texttt{complete}} & id тренировки в URL & \makecell[l]{\{xp\_earned: 120,\\total\_volume: 4800,\\new\_level: 4\}} \\ \hline
+	\texttt{/dashboard/stats} & JWT-токен & \makecell[l]{\{total\_workouts: 18,\\total\_sets: 215,\\level: 7\}} \\ \hline
+	\makecell[l]{\texttt{/media/}\\\texttt{upload-avatar}} & FormData с полем file & \makecell[l]{\{avatar\_url:\\ "/media/avatars/...png"\}} \\ \hline
+\end{xltabular}
+\endgroup
+
+Внутреннее устройство серверной части представлено в таблице \ref{servercomponents:table}.
+
+\begin{xltabular}{\textwidth}{|p{4.2cm}|p{4.2cm}|X|}
+	\caption{Внутренние компоненты серверной части\label{servercomponents:table}}\\ \hline
+	\centrow Компонент & \centrow Расположение & \centrow Назначение \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{servercomponents:table}}
+	\centrow Компонент & \centrow Расположение & \centrow Назначение \\ \hline
+	\finishhead
+	Точка входа приложения & \texttt{main.py} & Создает объект FastAPI, подключает маршруты, CORS, обработчики ошибок и статическую раздачу медиафайлов. \\ \hline
+	Маршруты API & \texttt{api/v1/endpoints} & Принимают HTTP-запросы, вызывают зависимости авторизации и выполняют операции над данными. \\ \hline
+	Схемы данных & \texttt{schemas} & Описывают входные и выходные структуры API, используемые при проверке запросов и формировании ответов. \\ \hline
+	Модели данных & \texttt{models} & Связывают таблицы базы данных с объектами серверного приложения. \\ \hline
+	Ядро приложения & \texttt{core} & Содержит настройки, подключение к базе данных, безопасность, зависимости, middleware и обработку исключений. \\ \hline
+	Аналитика & \texttt{analytics} & Выполняет расчет тренировочных показателей, используемых в статистике и при завершении тренировки. \\ \hline
+	Геймификация & \texttt{gamification} & Рассчитывает опыт, обновляет серии активности и проверяет условия получения достижений. \\ \hline
+	Сервисы & \texttt{services} & Содержат прикладные операции, которые используются несколькими маршрутами. \\ \hline
+\end{xltabular}
+
+\subsubsection{Служебный маршрут проверки работоспособности}
+
+Служебный маршрут \texttt{GET /} проверяет работоспособность серверной части. Он не требует авторизации и при успешной обработке возвращает JSON-ответ о доступности API.
+
+\subsubsection{Аутентификация}
+
+Группа маршрутов аутентификации обеспечивает регистрацию, вход в систему и получение данных текущего пользователя. Основные маршруты представлены в таблице \ref{authroutes:table}.
+
+\begin{xltabular}{\textwidth}{|p{4.2cm}|p{3.4cm}|X|}
+	\caption{Маршруты аутентификации\label{authroutes:table}}\\ \hline
+	\centrow Маршрут & \centrow Метод & \centrow Назначение \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{authroutes:table}}
+	\centrow Маршрут & \centrow Метод & \centrow Назначение \\ \hline
+	\finishhead
+	\texttt{/auth/register} & POST & Создание учетной записи пользователя. \\ \hline
+	\texttt{/auth/login} & POST & Проверка учетных данных и выдача токена доступа. \\ \hline
+	\texttt{/auth/me} & GET & Получение данных текущего авторизованного пользователя. \\ \hline
+\end{xltabular}
+
+При регистрации пароль сохраняется в виде хэша. При входе сервер проверяет учетные данные и формирует JWT-токен для обращения к защищенным маршрутам.
+
+\subsubsection{Упражнения и группы мышц}
+
+Группа маршрутов упражнений обеспечивает справочник упражнений и групп мышц для тренировок и недельного плана.
+
+Основные маршруты данной группы представлены в таблице \ref{exerciseroutes:table}.
+
+\begin{xltabular}{\textwidth}{|p{5.4cm}|p{2.3cm}|X|}
+	\caption{Маршруты работы с упражнениями\label{exerciseroutes:table}}\\ \hline
+	\centrow Маршрут & \centrow Метод & \centrow Назначение \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{exerciseroutes:table}}
+	\centrow Маршрут & \centrow Метод & \centrow Назначение \\ \hline
+	\finishhead
+	\texttt{/exercises/} & GET & Получение списка упражнений с фильтрацией по группе мышц и поисковой строке. \\ \hline
+	\texttt{/exercises/muscle-groups/all} & GET & Получение списка групп мышц. \\ \hline
+	\texttt{/exercises/\{exercise\_id\}} & GET & Получение сведений о конкретном упражнении. \\ \hline
+\end{xltabular}
+
+\subsubsection{Тренировки и подходы}
+
+Группа маршрутов тренировок обеспечивает создание тренировок, добавление упражнений и подходов, получение списка, просмотр карточки, удаление и завершение занятия.
+
+Основные маршруты тренировок представлены в таблице \ref{workoutroutes:table}.
+
+\begin{xltabular}{\textwidth}{|p{5.1cm}|p{2.5cm}|X|}
+	\caption{Маршруты работы с тренировками\label{workoutroutes:table}}\\ \hline
+	\centrow Маршрут & \centrow Метод & \centrow Назначение \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{workoutroutes:table}}
+	\centrow Маршрут & \centrow Метод & \centrow Назначение \\ \hline
+	\finishhead
+	\texttt{/workouts/} & POST & Создание тренировки. \\ \hline
+	\texttt{/workouts/} & GET & Получение списка тренировок текущего пользователя. \\ \hline
+	\texttt{/workouts/\{workout\_id\}} & GET & Получение карточки выбранной тренировки. \\ \hline
+	\makecell[l]{\texttt{/workouts/\{workout\_id\}/}\\\texttt{exercises}} & POST & Добавление упражнения в тренировку. \\ \hline
+	\makecell[l]{\texttt{/workouts/workout-}\\\texttt{exercises/\{id\}/sets}} & POST & Добавление подхода к упражнению. \\ \hline
+	\makecell[l]{\texttt{/workouts/\{workout\_id\}/}\\\texttt{complete}} & POST & Завершение тренировки и начисление опыта. \\ \hline
+	\texttt{/workouts/\{workout\_id\}} & DELETE & Удаление тренировки. \\ \hline
+\end{xltabular}
+
+Ключевой сценарий данной группы -- завершение тренировки: сервер проверяет владельца занятия, загружает упражнения и подходы, рассчитывает итоговые показатели, обновляет уровень, серию и достижения.
+
+Последовательность взаимодействия клиентской части, серверного API, базы данных и компонентов геймификации при записи тренировки представлена на рисунке \ref{workoutsequence:image}.
+
+\begin{figure}[H]
+\center{\includegraphics[width=1\linewidth]{fittrack_workout_sequence.eps}}
+\caption{Диаграмма последовательности записи тренировки}
+\label{workoutsequence:image}
+\end{figure}
+
+Сценарий включает создание карточки тренировки, добавление упражнений, фиксацию подходов и завершение занятия.
+
+\subsubsection{Статистика и аналитика}
+
+Группа маршрутов панели показателей формирует аналитические данные для панели, серий активности, таблицы лидеров и карты мышц.
+
+Показатели рассчитываются на основании тренировок, упражнений и подходов пользователя.
+
+\subsubsection{Достижения и геймификация}
+
+Геймификация включает очки опыта, уровни, серии активности и достижения. Начисление опыта выполняется при завершении тренировки и при получении достижения.
+
+Маршрут \texttt{GET /achievements/} возвращает список достижений пользователя. Проверка достижений выполняется серверной частью на основании количества тренировок, подходов, тренировочного объема, серии активности, уровня пользователя и разнообразия задействованных групп мышц.
+
+\subsubsection{Медиафайлы и социальные функции}
+
+Группа маршрутов медиафайлов обеспечивает загрузку аватара, фотографий тренировки и пользовательской галереи. Файлы сохраняются в хранилище, а в базе данных хранится путь и связь с пользователем.
+
+Социальные маршруты позволяют оформить подписку на пользователя, отменить подписку, просмотреть публичный профиль, получить списки подписчиков и подписок, а также просмотреть ленту тренировок пользователей, на которых оформлена подписка.
+
+\subsection{Проект базы данных программно-информационной системы}
+
+База данных хранит пользователей, тренировки, упражнения, подходы, достижения, медиафайлы, подписки и начисления опыта.
+
+\clearpage
+\subsubsection{ER-модель данных}
+
+Основными сущностями базы данных являются \texttt{users}, \texttt{workouts}, \texttt{workout\_exercises}, \texttt{exercise\_sets}, \texttt{exercises}, \texttt{muscle\_groups}, \texttt{weekly\_plan\_items}, \texttt{achievements}, \texttt{user\_achievements}, \texttt{xp\_logs}, \texttt{media} и \texttt{follows}.
+
+ER-диаграмма базы данных программной системы представлена на рисунке \ref{er:image}.
+
+\begin{figure}[H]
+\center{\includegraphics[height=0.78\textheight,keepaspectratio]{fittrack_er}}
+\caption{ER-диаграмма базы данных программной системы}
+\label{er:image}
+\end{figure}
+
+Пользователь связан с тренировками отношением «один ко многим». Тренировка содержит несколько упражнений, упражнение в составе тренировки -- несколько подходов, а справочник упражнений связан с группами мышц.
+
+Достижения и пользователи связаны через таблицу полученных достижений. Подписки реализованы отдельной таблицей, содержащей пользователя-подписчика и пользователя, на которого оформлена подписка.
+
+\subsubsection{Нормализация}
+
+Структура базы данных приведена к третьей нормальной форме. Данные пользователей, тренировок, упражнений, групп мышц, подходов, достижений и медиафайлов хранятся в отдельных таблицах.
+
+Группы мышц вынесены в таблицу \texttt{muscle\_groups}. Справочные упражнения отделены от упражнений, фактически добавленных в тренировку. Недельный план хранится в \texttt{weekly\_plan\_items}, а факты получения достижений и начисления опыта вынесены в отдельные отношения.
+
+\subsubsection{Реляционная модель данных}
+
+Графическое представление реляционной модели приведено на рисунке \ref{relationalmodel:image}. На диаграмме показаны таблицы, ключи, уникальные ограничения и связи.
+
+\begin{figure}[H]
+\center{\includegraphics[width=1\linewidth]{fittrack_relational_model}}
+\caption{Реляционная модель базы данных программной системы}
+\label{relationalmodel:image}
+\end{figure}
+
+Реляционная модель данных программной системы включает отношения, представленные в таблице \ref{relations:table}. Подробная структура атрибутов приведена в подразделе \ref{tablestructure:subsection}.
+
+\begin{xltabular}{\textwidth}{|p{4.2cm}|X|}
+	\caption{Отношения реляционной модели данных\label{relations:table}}\\ \hline
+	\centrow Отношение & \centrow Назначение \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{relations:table}}
+	\centrow Отношение & \centrow Назначение \\ \hline
+	\finishhead
+	\texttt{users} & хранение учетных записей пользователей и показателей геймификации. \\ \hline
+	\texttt{workouts} & хранение тренировок, созданных пользователями. \\ \hline
+	\texttt{muscle\_groups} & хранение справочника групп мышц. \\ \hline
+	\texttt{exercises} & хранение справочника упражнений. \\ \hline
+	\texttt{weekly\_plan\_items} & хранение упражнений, добавленных пользователем в недельный план тренировок. \\ \hline
+	\texttt{workout\_exercises} & связь тренировки с упражнениями, добавленными пользователем. \\ \hline
+	\texttt{exercise\_sets} & хранение подходов по упражнениям в составе тренировки. \\ \hline
+	\texttt{achievements} & хранение справочника достижений. \\ \hline
+	\texttt{user\_achievements} & фиксация достижений, полученных пользователями. \\ \hline
+	\texttt{xp\_logs} & хранение истории начисления опыта. \\ \hline
+	\texttt{media} & хранение сведений о загруженных пользовательских файлах. \\ \hline
+	\texttt{follows} & хранение подписок между пользователями. \\ \hline
+\end{xltabular}
+
+\subsubsection{Описание структуры таблиц}
+\label{tablestructure:subsection}
+
+В данном подразделе приведены ключи, обязательность, имена столбцов, типы данных и размеры.
+
+Таблица \texttt{users} используется для хранения учетных записей пользователей, а также показателей опыта, уровня и серии активности. Структура ее атрибутов представлена в таблице \ref{usersattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{users} (Пользователи)\label{usersattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{usersattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & VARCHAR & 36 \\ \hline
+	& * & \texttt{email} & VARCHAR & 255 \\ \hline
+	& * & \texttt{username} & VARCHAR & 50 \\ \hline
+	& * & \texttt{hashed\_password} & TEXT & \\ \hline
+	& & \texttt{avatar\_url} & VARCHAR & \\ \hline
+	& & \texttt{gender} & VARCHAR & 20 \\ \hline
+	& & \texttt{height} & INTEGER & \\ \hline
+	& & \texttt{weight} & FLOAT & \\ \hline
+	& & \texttt{birth\_date} & DATE & \\ \hline
+	& & \texttt{goal} & TEXT & \\ \hline
+	& * & \texttt{level} & INTEGER & \\ \hline
+	& * & \texttt{xp} & INTEGER & \\ \hline
+	& * & \texttt{streak\_days} & INTEGER & \\ \hline
+	& & \texttt{last\_activity\_date} & DATE & \\ \hline
+	& * & \texttt{created\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+Таблица \texttt{workouts} хранит тренировки пользователя. Структура ее атрибутов представлена в таблице \ref{workoutsattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{workouts} (Тренировки)\label{workoutsattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{workoutsattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & VARCHAR & 36 \\ \hline
+	FK & * & \texttt{user\_id} & VARCHAR & 36 \\ \hline
+	& & \texttt{title} & VARCHAR & 150 \\ \hline
+	& & \texttt{note} & TEXT & \\ \hline
+	& & \texttt{duration\_minutes} & INTEGER & \\ \hline
+	& & \texttt{calories} & INTEGER & \\ \hline
+	& & \texttt{completed\_at} & TIMESTAMP & \\ \hline
+	& * & \texttt{xp\_earned} & INTEGER & \\ \hline
+	& * & \texttt{created\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+Таблица \texttt{muscle\_groups} содержит справочник групп мышц. Структура ее атрибутов представлена в таблице \ref{musclegroupsattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{muscle\_groups} (Группы мышц)\label{musclegroupsattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{musclegroupsattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & INTEGER & \\ \hline
+	& * & \texttt{name} & VARCHAR & 100 \\ \hline
+\end{xltabular}
+
+Таблица \texttt{exercises} содержит справочник упражнений. Структура ее атрибутов представлена в таблице \ref{exercisesattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{exercises} (Упражнения)\label{exercisesattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{exercisesattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & VARCHAR & 36 \\ \hline
+	& * & \texttt{name} & VARCHAR & 150 \\ \hline
+	& & \texttt{description} & TEXT & \\ \hline
+	FK & * & \texttt{muscle\_group\_id} & INTEGER & \\ \hline
+	& & \texttt{equipment} & VARCHAR & 100 \\ \hline
+	& & \texttt{difficulty} & VARCHAR & 50 \\ \hline
+	& & \texttt{video\_url} & TEXT & \\ \hline
+	& * & \texttt{created\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+Таблица \texttt{weekly\_plan\_items} хранит упражнения, включенные пользователем в недельный план тренировок. Для сочетания пользователя, дня недели и упражнения задано уникальное ограничение, предотвращающее повторное добавление одного и того же упражнения в один день плана. Структура атрибутов таблицы представлена в таблице \ref{weeklyplanitemsattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{weekly\_plan\_items} (Недельный план)\label{weeklyplanitemsattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{weeklyplanitemsattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & VARCHAR & 36 \\ \hline
+	FK & * & \texttt{user\_id} & VARCHAR & 36 \\ \hline
+	& * & \texttt{day} & VARCHAR & 20 \\ \hline
+	FK & * & \texttt{exercise\_id} & VARCHAR & 36 \\ \hline
+	& * & \texttt{order\_index} & INTEGER & \\ \hline
+	& * & \texttt{created\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+Таблица \texttt{workout\_exercises} связывает тренировку и выбранные упражнения. Структура ее атрибутов представлена в таблице \ref{workoutexercisesattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{workout\_exercises} (Упражнения в тренировке)\label{workoutexercisesattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{workoutexercisesattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & VARCHAR & 36 \\ \hline
+	FK & * & \texttt{workout\_id} & VARCHAR & 36 \\ \hline
+	FK & * & \texttt{exercise\_id} & VARCHAR & 36 \\ \hline
+	& * & \texttt{order\_index} & INTEGER & \\ \hline
+	& * & \texttt{created\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+Таблица \texttt{exercise\_sets} хранит подходы, выполненные в рамках упражнения. Структура ее атрибутов представлена в таблице \ref{exercisesetsattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{exercise\_sets} (Подходы)\label{exercisesetsattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{exercisesetsattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & VARCHAR & 36 \\ \hline
+	FK & * & \texttt{workout\_exercise\_id} & VARCHAR & 36 \\ \hline
+	& * & \texttt{set\_number} & INTEGER & \\ \hline
+	& & \texttt{reps} & INTEGER & \\ \hline
+	& & \texttt{weight} & NUMERIC & 6,2 \\ \hline
+	& & \texttt{duration\_seconds} & INTEGER & \\ \hline
+	& & \texttt{distance\_meters} & INTEGER & \\ \hline
+	& * & \texttt{created\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+Таблица \texttt{achievements} содержит справочник достижений. Структура ее атрибутов представлена в таблице \ref{achievementsattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{achievements} (Достижения)\label{achievementsattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{achievementsattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & UUID & \\ \hline
+	& * & \texttt{title} & VARCHAR & 150 \\ \hline
+	& & \texttt{description} & TEXT & \\ \hline
+	& & \texttt{icon} & TEXT & \\ \hline
+	& * & \texttt{xp\_reward} & INTEGER & \\ \hline
+	& * & \texttt{created\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+Таблица \texttt{user\_achievements} фиксирует достижения, полученные пользователями. Структура ее атрибутов представлена в таблице \ref{userachievementsattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{user\_achievements} (Достижения пользователей)\label{userachievementsattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{userachievementsattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & UUID & \\ \hline
+	FK & * & \texttt{user\_id} & VARCHAR & 36 \\ \hline
+	FK & * & \texttt{achievement\_id} & UUID & \\ \hline
+	& * & \texttt{earned\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+Таблица \texttt{xp\_logs} хранит историю начисления опыта пользователю. Структура ее атрибутов представлена в таблице \ref{xplogsattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{xp\_logs} (Журнал опыта)\label{xplogsattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{xplogsattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & UUID & \\ \hline
+	FK & * & \texttt{user\_id} & VARCHAR & 36 \\ \hline
+	& * & \texttt{amount} & INTEGER & \\ \hline
+	& * & \texttt{source} & VARCHAR & 100 \\ \hline
+	& * & \texttt{created\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+Таблица \texttt{media} предназначена для хранения сведений о пользовательских изображениях. Структура ее атрибутов представлена в таблице \ref{mediaattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{media} (Медиафайлы)\label{mediaattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{mediaattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & UUID & \\ \hline
+	FK & * & \texttt{user\_id} & VARCHAR & 36 \\ \hline
+	FK & & \texttt{workout\_id} & VARCHAR & 36 \\ \hline
+	& * & \texttt{media\_type} & VARCHAR & 50 \\ \hline
+	& * & \texttt{file\_url} & VARCHAR & 500 \\ \hline
+	& * & \texttt{created\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+Таблица \texttt{follows} хранит подписки между пользователями. Структура ее атрибутов представлена в таблице \ref{followsattrs:table}.
+
+\begin{xltabular}{\textwidth}{|p{1.8cm}|p{2.1cm}|p{4.5cm}|p{2.8cm}|p{1.4cm}|}
+	\caption{Атрибуты таблицы \texttt{follows} (Подписки)\label{followsattrs:table}}\\ \hline
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{followsattrs:table}}
+	\centrow Key Type & \centrow Opt. & \centrow Column name & \centrow Data Type & \centrow Size \\ \hline
+	\finishhead
+	PK & * & \texttt{id} & UUID & \\ \hline
+	FK & * & \texttt{follower\_id} & VARCHAR & 36 \\ \hline
+	FK & * & \texttt{following\_id} & VARCHAR & 36 \\ \hline
+	& * & \texttt{created\_at} & TIMESTAMP & \\ \hline
+\end{xltabular}
+
+\subsection{Эксплуатация и развертывание}
+
+Для развертывания используется Docker.
+
+Конфигурация \texttt{docker-compose.yml} описывает базу данных, серверное приложение и клиентское приложение. PostgreSQL запускается раньше серверной части, готовность контролируется проверкой контейнера.
+
+Компоненты Docker-окружения представлены в таблице \ref{deploycomponents:table}.
+
+\begin{xltabular}{\textwidth}{|p{4.2cm}|X|}
+	\caption{Компоненты окружения для эксплуатации программной системы\label{deploycomponents:table}}\\ \hline
+	\centrow Компонент & \centrow Назначение \\ \hline
+	\endfirsthead
+	\continuecaption{Продолжение таблицы \ref{deploycomponents:table}}
+	\centrow Компонент & \centrow Назначение \\ \hline
+	\finishhead
+	\texttt{db} & контейнер PostgreSQL для хранения структурированных данных программной системы. \\ \hline
+	\texttt{backend} & контейнер серверного приложения FitTrack API, реализующего REST API и бизнес-логику. \\ \hline
+	\texttt{frontend} & контейнер клиентского приложения, собранного в статические файлы и размещенного в nginx. \\ \hline
+	\texttt{postgres\_data} & том Docker для сохранения данных PostgreSQL между перезапусками контейнеров. \\ \hline
+	\texttt{media\_data} & том Docker для хранения аватаров и медиафайлов тренировок. \\ \hline
+\end{xltabular}
+
+Сервис \texttt{db} использует образ \texttt{postgres:16-alpine}; данные сохраняются во внешнем томе \texttt{postgres\_data}, готовность СУБД проверяется командой \texttt{pg\_isready}.
+
+Сервис \texttt{backend} собирается из файла \texttt{backend/Dockerfile} на базе образа \texttt{python:3.12-slim}; API запускается через \texttt{uvicorn} на порту 8000.
+
+Серверное приложение получает параметры через переменные \texttt{DATABASE\_URL}, \texttt{SECRET\_KEY}, \texttt{ALGORITHM} и \texttt{ACCESS\_TOKEN\_EXPIRE\_MINUTES}. При старте сервер создает каталоги для медиафайлов, подготавливает таблицы и заполняет справочные данные.
+
+Сервис \texttt{frontend} собирается из файла \texttt{frontend/Dockerfile}: Vite формирует статические файлы, после чего они публикуются через \texttt{nginx:1.27-alpine} на порту 8080.
+
+Такое развертывание обеспечивает воспроизводимый запуск, разделение компонентов и сохранение БД и медиафайлов между перезапусками.
+
